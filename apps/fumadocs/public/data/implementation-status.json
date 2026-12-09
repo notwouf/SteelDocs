@@ -1,0 +1,6269 @@
+{
+  "meta": {
+    "source": "nightly",
+    "steel_version": "0.17.0+mc26.3",
+    "steel_commit": "b77d47b06cbc05516c600f3c1b6c8aebd5c3ee00",
+    "steel_committed_at": "2026-11-18T21:31:55+01:00"
+  },
+  "blocks": {
+    "GrassBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement bonemeal behavior."
+      ],
+      "entries": [
+        "grass_block"
+      ]
+    },
+    "SnowyBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "podzol"
+      ]
+    },
+    "RotatedPillarBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pale_oak_wood",
+        "oak_log",
+        "spruce_log",
+        "birch_log",
+        "jungle_log",
+        "acacia_log",
+        "cherry_log",
+        "dark_oak_log",
+        "pale_oak_log",
+        "mangrove_log",
+        "poplar_log",
+        "muddy_mangrove_roots",
+        "bamboo_block",
+        "stripped_spruce_log",
+        "stripped_birch_log",
+        "stripped_jungle_log",
+        "stripped_acacia_log",
+        "stripped_cherry_log",
+        "stripped_dark_oak_log",
+        "stripped_pale_oak_log",
+        "stripped_oak_log",
+        "stripped_mangrove_log",
+        "stripped_poplar_log",
+        "stripped_bamboo_block",
+        "oak_wood",
+        "spruce_wood",
+        "birch_wood",
+        "jungle_wood",
+        "acacia_wood",
+        "cherry_wood",
+        "dark_oak_wood",
+        "mangrove_wood",
+        "poplar_wood",
+        "stripped_oak_wood",
+        "stripped_spruce_wood",
+        "stripped_birch_wood",
+        "stripped_jungle_wood",
+        "stripped_acacia_wood",
+        "stripped_cherry_wood",
+        "stripped_dark_oak_wood",
+        "stripped_pale_oak_wood",
+        "stripped_mangrove_wood",
+        "stripped_poplar_wood",
+        "basalt",
+        "polished_basalt",
+        "quartz_pillar",
+        "purpur_pillar",
+        "bone_block",
+        "warped_stem",
+        "stripped_warped_stem",
+        "warped_hyphae",
+        "stripped_warped_hyphae",
+        "crimson_stem",
+        "stripped_crimson_stem",
+        "crimson_hyphae",
+        "stripped_crimson_hyphae",
+        "deepslate",
+        "ochre_froglight",
+        "verdant_froglight",
+        "pearlescent_froglight"
+      ]
+    },
+    "SaplingBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement random ticking, bonemeal growth, and tree grower behavior."
+      ],
+      "entries": [
+        "oak_sapling",
+        "spruce_sapling",
+        "birch_sapling",
+        "jungle_sapling",
+        "acacia_sapling",
+        "cherry_sapling",
+        "dark_oak_sapling",
+        "pale_oak_sapling",
+        "poplar_sapling"
+      ]
+    },
+    "MangrovePropaguleBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mangrove_propagule"
+      ]
+    },
+    "LiquidBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "water",
+        "lava"
+      ]
+    },
+    "SandBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sand",
+        "red_sand"
+      ]
+    },
+    "BrushableBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "suspicious_sand",
+        "suspicious_gravel"
+      ]
+    },
+    "ColoredFallingBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "gravel"
+      ]
+    },
+    "DropExperienceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "gold_ore",
+        "deepslate_gold_ore",
+        "iron_ore",
+        "deepslate_iron_ore",
+        "coal_ore",
+        "deepslate_coal_ore",
+        "nether_gold_ore",
+        "lapis_ore",
+        "deepslate_lapis_ore",
+        "diamond_ore",
+        "deepslate_diamond_ore",
+        "emerald_ore",
+        "deepslate_emerald_ore",
+        "nether_quartz_ore",
+        "copper_ore",
+        "deepslate_copper_ore"
+      ]
+    },
+    "MangroveRootsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mangrove_roots"
+      ]
+    },
+    "TintedParticleLeavesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_leaves",
+        "birch_leaves",
+        "jungle_leaves",
+        "acacia_leaves",
+        "dark_oak_leaves"
+      ]
+    },
+    "LeavesBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "spruce_leaves"
+      ]
+    },
+    "UntintedParticleLeavesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cherry_leaves",
+        "pale_oak_leaves",
+        "red_poplar_leaves",
+        "orange_poplar_leaves",
+        "yellow_poplar_leaves",
+        "azalea_leaves",
+        "flowering_azalea_leaves"
+      ]
+    },
+    "MangroveLeavesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mangrove_leaves"
+      ]
+    },
+    "SpongeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sponge"
+      ]
+    },
+    "WetSpongeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "wet_sponge"
+      ]
+    },
+    "TransparentBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "glass"
+      ]
+    },
+    "DispenserBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "dispenser"
+      ]
+    },
+    "NoteBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "note_block"
+      ]
+    },
+    "BedBlock": {
+      "implemented": true,
+      "todos": [
+        "Mirror vanilla `BedBlock.kickVillagerOutOfBed` once villager sleeping",
+        "Mirror vanilla `kickVillagerOutOfBed`: find a sleeping"
+      ],
+      "entries": [
+        "white_bed",
+        "orange_bed",
+        "magenta_bed",
+        "light_blue_bed",
+        "yellow_bed",
+        "lime_bed",
+        "pink_bed",
+        "gray_bed",
+        "light_gray_bed",
+        "cyan_bed",
+        "purple_bed",
+        "blue_bed",
+        "brown_bed",
+        "green_bed",
+        "red_bed",
+        "black_bed"
+      ]
+    },
+    "StrawBedBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "straw_bed"
+      ]
+    },
+    "PoweredRailBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "powered_rail",
+        "activator_rail"
+      ]
+    },
+    "DetectorRailBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "detector_rail"
+      ]
+    },
+    "PistonBaseBlock": {
+      "implemented": true,
+      "todos": [
+        "Pass the block entity to loot evaluation once block-entity components and"
+      ],
+      "entries": [
+        "sticky_piston",
+        "piston"
+      ]
+    },
+    "WebBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cobweb"
+      ]
+    },
+    "TallGrassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "short_grass",
+        "fern"
+      ]
+    },
+    "DryVegetationBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dead_bush"
+      ]
+    },
+    "BushBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "bush",
+        "red_shrub"
+      ]
+    },
+    "ShortDryGrassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "short_dry_grass"
+      ]
+    },
+    "TallDryGrassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tall_dry_grass"
+      ]
+    },
+    "SeagrassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "seagrass"
+      ]
+    },
+    "TallSeagrassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tall_seagrass"
+      ]
+    },
+    "PistonHeadBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "piston_head"
+      ]
+    },
+    "StairBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_wool_stairs",
+        "orange_wool_stairs",
+        "magenta_wool_stairs",
+        "light_blue_wool_stairs",
+        "yellow_wool_stairs",
+        "lime_wool_stairs",
+        "pink_wool_stairs",
+        "gray_wool_stairs",
+        "light_gray_wool_stairs",
+        "cyan_wool_stairs",
+        "purple_wool_stairs",
+        "blue_wool_stairs",
+        "brown_wool_stairs",
+        "green_wool_stairs",
+        "red_wool_stairs",
+        "black_wool_stairs",
+        "oak_stairs",
+        "cobblestone_stairs",
+        "brick_stairs",
+        "stone_brick_stairs",
+        "mud_brick_stairs",
+        "resin_brick_stairs",
+        "nether_brick_stairs",
+        "sandstone_stairs",
+        "spruce_stairs",
+        "birch_stairs",
+        "jungle_stairs",
+        "quartz_stairs",
+        "acacia_stairs",
+        "cherry_stairs",
+        "dark_oak_stairs",
+        "pale_oak_stairs",
+        "mangrove_stairs",
+        "poplar_stairs",
+        "bamboo_stairs",
+        "bamboo_mosaic_stairs",
+        "prismarine_stairs",
+        "prismarine_brick_stairs",
+        "dark_prismarine_stairs",
+        "red_sandstone_stairs",
+        "purpur_stairs",
+        "white_concrete_stairs",
+        "orange_concrete_stairs",
+        "magenta_concrete_stairs",
+        "light_blue_concrete_stairs",
+        "yellow_concrete_stairs",
+        "lime_concrete_stairs",
+        "pink_concrete_stairs",
+        "gray_concrete_stairs",
+        "light_gray_concrete_stairs",
+        "cyan_concrete_stairs",
+        "purple_concrete_stairs",
+        "blue_concrete_stairs",
+        "brown_concrete_stairs",
+        "green_concrete_stairs",
+        "red_concrete_stairs",
+        "black_concrete_stairs",
+        "polished_granite_stairs",
+        "smooth_red_sandstone_stairs",
+        "mossy_stone_brick_stairs",
+        "polished_diorite_stairs",
+        "mossy_cobblestone_stairs",
+        "end_stone_brick_stairs",
+        "stone_stairs",
+        "smooth_sandstone_stairs",
+        "smooth_quartz_stairs",
+        "granite_stairs",
+        "andesite_stairs",
+        "red_nether_brick_stairs",
+        "polished_andesite_stairs",
+        "diorite_stairs",
+        "crimson_stairs",
+        "warped_stairs",
+        "blackstone_stairs",
+        "polished_blackstone_brick_stairs",
+        "polished_blackstone_stairs",
+        "tuff_stairs",
+        "polished_tuff_stairs",
+        "tuff_brick_stairs",
+        "sulfur_stairs",
+        "polished_sulfur_stairs",
+        "sulfur_brick_stairs",
+        "cinnabar_stairs",
+        "polished_cinnabar_stairs",
+        "cinnabar_brick_stairs",
+        "waxed_cut_copper_stairs",
+        "waxed_exposed_cut_copper_stairs",
+        "waxed_weathered_cut_copper_stairs",
+        "waxed_oxidized_cut_copper_stairs",
+        "cobbled_deepslate_stairs",
+        "polished_deepslate_stairs",
+        "deepslate_tile_stairs",
+        "deepslate_brick_stairs"
+      ]
+    },
+    "SlabBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_wool_slab",
+        "orange_wool_slab",
+        "magenta_wool_slab",
+        "light_blue_wool_slab",
+        "yellow_wool_slab",
+        "lime_wool_slab",
+        "pink_wool_slab",
+        "gray_wool_slab",
+        "light_gray_wool_slab",
+        "cyan_wool_slab",
+        "purple_wool_slab",
+        "blue_wool_slab",
+        "brown_wool_slab",
+        "green_wool_slab",
+        "red_wool_slab",
+        "black_wool_slab",
+        "resin_brick_slab",
+        "prismarine_slab",
+        "prismarine_brick_slab",
+        "dark_prismarine_slab",
+        "oak_slab",
+        "spruce_slab",
+        "birch_slab",
+        "jungle_slab",
+        "acacia_slab",
+        "cherry_slab",
+        "dark_oak_slab",
+        "pale_oak_slab",
+        "mangrove_slab",
+        "poplar_slab",
+        "bamboo_slab",
+        "bamboo_mosaic_slab",
+        "stone_slab",
+        "sandstone_slab",
+        "cut_sandstone_slab",
+        "petrified_oak_slab",
+        "cobblestone_slab",
+        "brick_slab",
+        "stone_brick_slab",
+        "mud_brick_slab",
+        "nether_brick_slab",
+        "quartz_slab",
+        "red_sandstone_slab",
+        "cut_red_sandstone_slab",
+        "smooth_stone_slab",
+        "purpur_slab",
+        "white_concrete_slab",
+        "orange_concrete_slab",
+        "magenta_concrete_slab",
+        "light_blue_concrete_slab",
+        "yellow_concrete_slab",
+        "lime_concrete_slab",
+        "pink_concrete_slab",
+        "gray_concrete_slab",
+        "light_gray_concrete_slab",
+        "cyan_concrete_slab",
+        "purple_concrete_slab",
+        "blue_concrete_slab",
+        "brown_concrete_slab",
+        "green_concrete_slab",
+        "red_concrete_slab",
+        "black_concrete_slab",
+        "polished_granite_slab",
+        "smooth_red_sandstone_slab",
+        "mossy_stone_brick_slab",
+        "polished_diorite_slab",
+        "mossy_cobblestone_slab",
+        "end_stone_brick_slab",
+        "smooth_sandstone_slab",
+        "smooth_quartz_slab",
+        "granite_slab",
+        "andesite_slab",
+        "red_nether_brick_slab",
+        "polished_andesite_slab",
+        "diorite_slab",
+        "crimson_slab",
+        "warped_slab",
+        "blackstone_slab",
+        "polished_blackstone_brick_slab",
+        "polished_blackstone_slab",
+        "tuff_slab",
+        "polished_tuff_slab",
+        "tuff_brick_slab",
+        "sulfur_slab",
+        "polished_sulfur_slab",
+        "sulfur_brick_slab",
+        "cinnabar_slab",
+        "polished_cinnabar_slab",
+        "cinnabar_brick_slab",
+        "waxed_cut_copper_slab",
+        "waxed_exposed_cut_copper_slab",
+        "waxed_weathered_cut_copper_slab",
+        "waxed_oxidized_cut_copper_slab",
+        "cobbled_deepslate_slab",
+        "polished_deepslate_slab",
+        "deepslate_tile_slab",
+        "deepslate_brick_slab"
+      ]
+    },
+    "MovingPistonBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "moving_piston"
+      ]
+    },
+    "FlowerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dandelion",
+        "golden_dandelion",
+        "torchflower",
+        "poppy",
+        "blue_orchid",
+        "allium",
+        "azure_bluet",
+        "red_tulip",
+        "orange_tulip",
+        "white_tulip",
+        "pink_tulip",
+        "oxeye_daisy",
+        "cornflower",
+        "lily_of_the_valley"
+      ]
+    },
+    "WitherRoseBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "wither_rose"
+      ]
+    },
+    "MushroomBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "brown_mushroom",
+        "red_mushroom"
+      ]
+    },
+    "TntBlock": {
+      "implemented": true,
+      "todos": [
+        "Check an arrow's pickup stack once arrows exist. Other projectiles use an empty"
+      ],
+      "entries": [
+        "tnt"
+      ]
+    },
+    "ChiseledBookShelfBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chiseled_bookshelf"
+      ]
+    },
+    "ShelfBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "acacia_shelf",
+        "bamboo_shelf",
+        "birch_shelf",
+        "cherry_shelf",
+        "crimson_shelf",
+        "dark_oak_shelf",
+        "jungle_shelf",
+        "mangrove_shelf",
+        "oak_shelf",
+        "pale_oak_shelf",
+        "poplar_shelf",
+        "spruce_shelf",
+        "warped_shelf"
+      ]
+    },
+    "TorchBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "torch",
+        "soul_torch",
+        "copper_torch"
+      ]
+    },
+    "WallTorchBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "wall_torch",
+        "soul_wall_torch",
+        "copper_wall_torch"
+      ]
+    },
+    "FireBlock": {
+      "implemented": true,
+      "todos": [
+        "Include adjacent flammable blocks once the flammability system exists.",
+        "Implement vanilla random tick behavior for fire spreading and aging"
+      ],
+      "entries": [
+        "fire"
+      ]
+    },
+    "SoulFireBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "soul_fire"
+      ]
+    },
+    "SpawnerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "spawner"
+      ]
+    },
+    "CreakingHeartBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "creaking_heart"
+      ]
+    },
+    "ChestBlock": {
+      "implemented": true,
+      "todos": [
+        "Preserve vanilla access ordering so loot-generation contention"
+      ],
+      "entries": [
+        "chest"
+      ]
+    },
+    "RedstoneWireBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_wire"
+      ]
+    },
+    "CraftingTableBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "crafting_table"
+      ]
+    },
+    "CropBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "wheat"
+      ]
+    },
+    "FarmlandBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "farmland"
+      ]
+    },
+    "FurnaceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "furnace"
+      ]
+    },
+    "StandingSignBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_sign",
+        "spruce_sign",
+        "birch_sign",
+        "acacia_sign",
+        "cherry_sign",
+        "jungle_sign",
+        "dark_oak_sign",
+        "pale_oak_sign",
+        "mangrove_sign",
+        "poplar_sign",
+        "bamboo_sign",
+        "crimson_sign",
+        "warped_sign"
+      ]
+    },
+    "DoorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_door",
+        "iron_door",
+        "spruce_door",
+        "birch_door",
+        "jungle_door",
+        "acacia_door",
+        "cherry_door",
+        "dark_oak_door",
+        "pale_oak_door",
+        "mangrove_door",
+        "poplar_door",
+        "bamboo_door",
+        "crimson_door",
+        "warped_door",
+        "waxed_copper_door",
+        "waxed_exposed_copper_door",
+        "waxed_weathered_copper_door",
+        "waxed_oxidized_copper_door"
+      ]
+    },
+    "LadderBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "ladder"
+      ]
+    },
+    "RailBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "rail"
+      ]
+    },
+    "WallSignBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_wall_sign",
+        "spruce_wall_sign",
+        "birch_wall_sign",
+        "acacia_wall_sign",
+        "cherry_wall_sign",
+        "jungle_wall_sign",
+        "dark_oak_wall_sign",
+        "pale_oak_wall_sign",
+        "mangrove_wall_sign",
+        "poplar_wall_sign",
+        "bamboo_wall_sign",
+        "crimson_wall_sign",
+        "warped_wall_sign"
+      ]
+    },
+    "CeilingHangingSignBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_hanging_sign",
+        "spruce_hanging_sign",
+        "birch_hanging_sign",
+        "acacia_hanging_sign",
+        "cherry_hanging_sign",
+        "jungle_hanging_sign",
+        "dark_oak_hanging_sign",
+        "pale_oak_hanging_sign",
+        "crimson_hanging_sign",
+        "warped_hanging_sign",
+        "mangrove_hanging_sign",
+        "poplar_hanging_sign",
+        "bamboo_hanging_sign"
+      ]
+    },
+    "WallHangingSignBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_wall_hanging_sign",
+        "spruce_wall_hanging_sign",
+        "birch_wall_hanging_sign",
+        "acacia_wall_hanging_sign",
+        "cherry_wall_hanging_sign",
+        "jungle_wall_hanging_sign",
+        "dark_oak_wall_hanging_sign",
+        "pale_oak_wall_hanging_sign",
+        "mangrove_wall_hanging_sign",
+        "poplar_wall_hanging_sign",
+        "crimson_wall_hanging_sign",
+        "warped_wall_hanging_sign",
+        "bamboo_wall_hanging_sign"
+      ]
+    },
+    "LeverBlock": {
+      "implemented": true,
+      "todos": [
+        "Client-local interaction/ambient dust particles are omitted."
+      ],
+      "entries": [
+        "lever"
+      ]
+    },
+    "PressurePlateBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "stone_pressure_plate",
+        "oak_pressure_plate",
+        "spruce_pressure_plate",
+        "birch_pressure_plate",
+        "jungle_pressure_plate",
+        "acacia_pressure_plate",
+        "cherry_pressure_plate",
+        "dark_oak_pressure_plate",
+        "pale_oak_pressure_plate",
+        "mangrove_pressure_plate",
+        "poplar_pressure_plate",
+        "bamboo_pressure_plate",
+        "crimson_pressure_plate",
+        "warped_pressure_plate",
+        "polished_blackstone_pressure_plate"
+      ]
+    },
+    "RedStoneOreBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_ore",
+        "deepslate_redstone_ore"
+      ]
+    },
+    "RedstoneTorchBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_torch"
+      ]
+    },
+    "RedstoneWallTorchBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_wall_torch"
+      ]
+    },
+    "ButtonBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "stone_button",
+        "oak_button",
+        "spruce_button",
+        "birch_button",
+        "jungle_button",
+        "acacia_button",
+        "cherry_button",
+        "dark_oak_button",
+        "pale_oak_button",
+        "mangrove_button",
+        "poplar_button",
+        "bamboo_button",
+        "crimson_button",
+        "warped_button",
+        "polished_blackstone_button"
+      ]
+    },
+    "SnowLayerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "snow"
+      ]
+    },
+    "IceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "ice"
+      ]
+    },
+    "CactusBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cactus"
+      ]
+    },
+    "CactusFlowerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cactus_flower"
+      ]
+    },
+    "SugarCaneBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sugar_cane"
+      ]
+    },
+    "JukeboxBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "jukebox"
+      ]
+    },
+    "FenceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_fence",
+        "nether_brick_fence",
+        "spruce_fence",
+        "birch_fence",
+        "jungle_fence",
+        "acacia_fence",
+        "cherry_fence",
+        "dark_oak_fence",
+        "pale_oak_fence",
+        "mangrove_fence",
+        "poplar_fence",
+        "bamboo_fence",
+        "crimson_fence",
+        "warped_fence"
+      ]
+    },
+    "NetherrackBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "netherrack"
+      ]
+    },
+    "SoulSandBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "soul_sand"
+      ]
+    },
+    "NetherPortalBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "nether_portal"
+      ]
+    },
+    "CarvedPumpkinBlock": {
+      "implemented": true,
+      "todos": [
+        "Add golem spawning behavior (iron, copper, snow) including dropper checks"
+      ],
+      "entries": [
+        "carved_pumpkin",
+        "jack_o_lantern"
+      ]
+    },
+    "CakeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cake"
+      ]
+    },
+    "RepeaterBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "repeater"
+      ]
+    },
+    "StainedGlassBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_stained_glass",
+        "orange_stained_glass",
+        "magenta_stained_glass",
+        "light_blue_stained_glass",
+        "yellow_stained_glass",
+        "lime_stained_glass",
+        "pink_stained_glass",
+        "gray_stained_glass",
+        "light_gray_stained_glass",
+        "cyan_stained_glass",
+        "purple_stained_glass",
+        "blue_stained_glass",
+        "brown_stained_glass",
+        "green_stained_glass",
+        "red_stained_glass",
+        "black_stained_glass"
+      ]
+    },
+    "TrapDoorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_trapdoor",
+        "spruce_trapdoor",
+        "birch_trapdoor",
+        "jungle_trapdoor",
+        "acacia_trapdoor",
+        "cherry_trapdoor",
+        "dark_oak_trapdoor",
+        "pale_oak_trapdoor",
+        "mangrove_trapdoor",
+        "poplar_trapdoor",
+        "bamboo_trapdoor",
+        "iron_trapdoor",
+        "crimson_trapdoor",
+        "warped_trapdoor",
+        "waxed_copper_trapdoor",
+        "waxed_exposed_copper_trapdoor",
+        "waxed_weathered_copper_trapdoor",
+        "waxed_oxidized_copper_trapdoor"
+      ]
+    },
+    "InfestedBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "infested_stone",
+        "infested_cobblestone",
+        "infested_stone_bricks",
+        "infested_mossy_stone_bricks",
+        "infested_cracked_stone_bricks",
+        "infested_chiseled_stone_bricks"
+      ]
+    },
+    "HugeMushroomBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "brown_mushroom_block",
+        "red_mushroom_block",
+        "mushroom_stem"
+      ]
+    },
+    "IronBarsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "iron_bars",
+        "waxed_copper_bars",
+        "waxed_exposed_copper_bars",
+        "waxed_weathered_copper_bars",
+        "waxed_oxidized_copper_bars",
+        "glass_pane"
+      ]
+    },
+    "WeatheringCopperBarsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_bars",
+        "exposed_copper_bars",
+        "weathered_copper_bars",
+        "oxidized_copper_bars"
+      ]
+    },
+    "ChainBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "iron_chain",
+        "waxed_copper_chain",
+        "waxed_exposed_copper_chain",
+        "waxed_weathered_copper_chain",
+        "waxed_oxidized_copper_chain"
+      ]
+    },
+    "WeatheringCopperChainBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_chain",
+        "exposed_copper_chain",
+        "weathered_copper_chain",
+        "oxidized_copper_chain"
+      ]
+    },
+    "PumpkinBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pumpkin"
+      ]
+    },
+    "AttachedStemBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "attached_pumpkin_stem",
+        "attached_melon_stem"
+      ]
+    },
+    "StemBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pumpkin_stem",
+        "melon_stem"
+      ]
+    },
+    "VineBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "vine"
+      ]
+    },
+    "GlowLichenBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "glow_lichen"
+      ]
+    },
+    "MultifaceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "resin_clump"
+      ]
+    },
+    "FenceGateBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_fence_gate",
+        "spruce_fence_gate",
+        "birch_fence_gate",
+        "jungle_fence_gate",
+        "acacia_fence_gate",
+        "cherry_fence_gate",
+        "dark_oak_fence_gate",
+        "pale_oak_fence_gate",
+        "mangrove_fence_gate",
+        "poplar_fence_gate",
+        "bamboo_fence_gate",
+        "crimson_fence_gate",
+        "warped_fence_gate"
+      ]
+    },
+    "MyceliumBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mycelium"
+      ]
+    },
+    "LilyPadBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lily_pad"
+      ]
+    },
+    "WallBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "resin_brick_wall",
+        "cobblestone_wall",
+        "mossy_cobblestone_wall",
+        "brick_wall",
+        "prismarine_wall",
+        "red_sandstone_wall",
+        "mossy_stone_brick_wall",
+        "granite_wall",
+        "stone_brick_wall",
+        "mud_brick_wall",
+        "nether_brick_wall",
+        "andesite_wall",
+        "red_nether_brick_wall",
+        "sandstone_wall",
+        "end_stone_brick_wall",
+        "diorite_wall",
+        "blackstone_wall",
+        "polished_blackstone_brick_wall",
+        "polished_blackstone_wall",
+        "tuff_wall",
+        "polished_tuff_wall",
+        "tuff_brick_wall",
+        "sulfur_wall",
+        "polished_sulfur_wall",
+        "sulfur_brick_wall",
+        "cinnabar_wall",
+        "polished_cinnabar_wall",
+        "cinnabar_brick_wall",
+        "cobbled_deepslate_wall",
+        "polished_deepslate_wall",
+        "deepslate_tile_wall",
+        "deepslate_brick_wall"
+      ]
+    },
+    "NetherWartBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "nether_wart"
+      ]
+    },
+    "EnchantingTableBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "enchanting_table"
+      ]
+    },
+    "BrewingStandBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "brewing_stand"
+      ]
+    },
+    "CauldronBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cauldron"
+      ]
+    },
+    "LayeredCauldronBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "water_cauldron",
+        "powder_snow_cauldron"
+      ]
+    },
+    "LavaCauldronBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lava_cauldron"
+      ]
+    },
+    "EndPortalBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "end_portal"
+      ]
+    },
+    "EndPortalFrameBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "end_portal_frame"
+      ]
+    },
+    "DragonEggBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dragon_egg"
+      ]
+    },
+    "RedstoneLampBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_lamp"
+      ]
+    },
+    "CocoaBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cocoa"
+      ]
+    },
+    "ShelfMushroomBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "shelf_mushroom"
+      ]
+    },
+    "EnderChestBlock": {
+      "implemented": true,
+      "todos": [
+        "Anger nearby piglins"
+      ],
+      "entries": [
+        "ender_chest"
+      ]
+    },
+    "TripWireHookBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tripwire_hook"
+      ]
+    },
+    "TripWireBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tripwire"
+      ]
+    },
+    "CommandBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "command_block",
+        "repeating_command_block",
+        "chain_command_block"
+      ]
+    },
+    "BeaconBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "beacon"
+      ]
+    },
+    "FlowerPotBlock": {
+      "implemented": true,
+      "todos": [
+        "Potted open/closed eyeblossoms do not transform at day/night yet."
+      ],
+      "entries": [
+        "flower_pot",
+        "potted_torchflower",
+        "potted_oak_sapling",
+        "potted_spruce_sapling",
+        "potted_birch_sapling",
+        "potted_jungle_sapling",
+        "potted_acacia_sapling",
+        "potted_cherry_sapling",
+        "potted_dark_oak_sapling",
+        "potted_pale_oak_sapling",
+        "potted_poplar_sapling",
+        "potted_mangrove_propagule",
+        "potted_fern",
+        "potted_dandelion",
+        "potted_golden_dandelion",
+        "potted_poppy",
+        "potted_blue_orchid",
+        "potted_allium",
+        "potted_azure_bluet",
+        "potted_red_tulip",
+        "potted_orange_tulip",
+        "potted_white_tulip",
+        "potted_pink_tulip",
+        "potted_oxeye_daisy",
+        "potted_cornflower",
+        "potted_lily_of_the_valley",
+        "potted_wither_rose",
+        "potted_red_mushroom",
+        "potted_brown_mushroom",
+        "potted_dead_bush",
+        "potted_cactus",
+        "potted_bamboo",
+        "potted_crimson_fungus",
+        "potted_warped_fungus",
+        "potted_crimson_roots",
+        "potted_warped_roots",
+        "potted_azalea_bush",
+        "potted_flowering_azalea_bush",
+        "potted_open_eyeblossom",
+        "potted_closed_eyeblossom"
+      ]
+    },
+    "CarrotBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "carrots"
+      ]
+    },
+    "PotatoBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "potatoes"
+      ]
+    },
+    "SkullBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "skeleton_skull",
+        "zombie_head",
+        "creeper_head",
+        "dragon_head",
+        "piglin_head"
+      ]
+    },
+    "WallSkullBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "skeleton_wall_skull",
+        "zombie_wall_head",
+        "creeper_wall_head",
+        "dragon_wall_head"
+      ]
+    },
+    "WitherSkullBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement wither spawning behavior (block pattern check and actual spawning)"
+      ],
+      "entries": [
+        "wither_skeleton_skull"
+      ]
+    },
+    "WitherWallSkullBlock": {
+      "implemented": true,
+      "todos": [
+        "implement set_placed_by (requires WitherSkullBlock::check_spawn to be implemented)"
+      ],
+      "entries": [
+        "wither_skeleton_wall_skull"
+      ]
+    },
+    "PlayerHeadBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "player_head"
+      ]
+    },
+    "PlayerWallHeadBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "player_wall_head"
+      ]
+    },
+    "PiglinWallSkullBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "piglin_wall_head"
+      ]
+    },
+    "AnvilBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "anvil",
+        "chipped_anvil",
+        "damaged_anvil"
+      ]
+    },
+    "TrappedChestBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "trapped_chest"
+      ]
+    },
+    "WeightedPressurePlateBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "light_weighted_pressure_plate",
+        "heavy_weighted_pressure_plate"
+      ]
+    },
+    "ComparatorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "comparator"
+      ]
+    },
+    "DaylightDetectorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "daylight_detector"
+      ]
+    },
+    "PoweredBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "redstone_block"
+      ]
+    },
+    "HopperBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "hopper"
+      ]
+    },
+    "DropperBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "dropper"
+      ]
+    },
+    "StainedGlassPaneBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_stained_glass_pane",
+        "orange_stained_glass_pane",
+        "magenta_stained_glass_pane",
+        "light_blue_stained_glass_pane",
+        "yellow_stained_glass_pane",
+        "lime_stained_glass_pane",
+        "pink_stained_glass_pane",
+        "gray_stained_glass_pane",
+        "light_gray_stained_glass_pane",
+        "cyan_stained_glass_pane",
+        "purple_stained_glass_pane",
+        "blue_stained_glass_pane",
+        "brown_stained_glass_pane",
+        "green_stained_glass_pane",
+        "red_stained_glass_pane",
+        "black_stained_glass_pane"
+      ]
+    },
+    "SlimeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "slime_block"
+      ]
+    },
+    "BarrierBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "barrier"
+      ]
+    },
+    "LightBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "light"
+      ]
+    },
+    "HayBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "hay_block"
+      ]
+    },
+    "WoolCarpetBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_carpet",
+        "orange_carpet",
+        "magenta_carpet",
+        "light_blue_carpet",
+        "yellow_carpet",
+        "lime_carpet",
+        "pink_carpet",
+        "gray_carpet",
+        "light_gray_carpet",
+        "cyan_carpet",
+        "purple_carpet",
+        "blue_carpet",
+        "brown_carpet",
+        "green_carpet",
+        "red_carpet",
+        "black_carpet"
+      ]
+    },
+    "TallFlowerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sunflower",
+        "lilac",
+        "rose_bush",
+        "peony"
+      ]
+    },
+    "DoublePlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tall_grass",
+        "large_fern",
+        "pitcher_plant"
+      ]
+    },
+    "BannerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_banner",
+        "orange_banner",
+        "magenta_banner",
+        "light_blue_banner",
+        "yellow_banner",
+        "lime_banner",
+        "pink_banner",
+        "gray_banner",
+        "light_gray_banner",
+        "cyan_banner",
+        "purple_banner",
+        "blue_banner",
+        "brown_banner",
+        "green_banner",
+        "red_banner",
+        "black_banner"
+      ]
+    },
+    "WallBannerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_wall_banner",
+        "orange_wall_banner",
+        "magenta_wall_banner",
+        "light_blue_wall_banner",
+        "yellow_wall_banner",
+        "lime_wall_banner",
+        "pink_wall_banner",
+        "gray_wall_banner",
+        "light_gray_wall_banner",
+        "cyan_wall_banner",
+        "purple_wall_banner",
+        "blue_wall_banner",
+        "brown_wall_banner",
+        "green_wall_banner",
+        "red_wall_banner",
+        "black_wall_banner"
+      ]
+    },
+    "EndRodBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "end_rod"
+      ]
+    },
+    "ChorusPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chorus_plant"
+      ]
+    },
+    "ChorusFlowerBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chorus_flower"
+      ]
+    },
+    "TorchflowerCropBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "torchflower_crop"
+      ]
+    },
+    "PitcherCropBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pitcher_crop"
+      ]
+    },
+    "BeetrootBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "beetroots"
+      ]
+    },
+    "PathBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dirt_path"
+      ]
+    },
+    "EndGatewayBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "end_gateway"
+      ]
+    },
+    "FrostedIceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "frosted_ice"
+      ]
+    },
+    "MagmaBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "magma_block"
+      ]
+    },
+    "StructureVoidBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "structure_void"
+      ]
+    },
+    "ObserverBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "observer"
+      ]
+    },
+    "ShulkerBoxBlock": {
+      "implemented": true,
+      "todos": [
+        "Anger nearby piglins (PiglinAi.angerNearbyPiglins)",
+        "maybe? shulkerBoxBlockEntity.unpackLootTable(player);",
+        "Handle preparation failures without reporting an empty"
+      ],
+      "entries": [
+        "shulker_box",
+        "white_shulker_box",
+        "orange_shulker_box",
+        "magenta_shulker_box",
+        "light_blue_shulker_box",
+        "yellow_shulker_box",
+        "lime_shulker_box",
+        "pink_shulker_box",
+        "gray_shulker_box",
+        "light_gray_shulker_box",
+        "cyan_shulker_box",
+        "purple_shulker_box",
+        "blue_shulker_box",
+        "brown_shulker_box",
+        "green_shulker_box",
+        "red_shulker_box",
+        "black_shulker_box"
+      ]
+    },
+    "GlazedTerracottaBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_glazed_terracotta",
+        "orange_glazed_terracotta",
+        "magenta_glazed_terracotta",
+        "light_blue_glazed_terracotta",
+        "yellow_glazed_terracotta",
+        "lime_glazed_terracotta",
+        "pink_glazed_terracotta",
+        "gray_glazed_terracotta",
+        "light_gray_glazed_terracotta",
+        "cyan_glazed_terracotta",
+        "purple_glazed_terracotta",
+        "blue_glazed_terracotta",
+        "brown_glazed_terracotta",
+        "green_glazed_terracotta",
+        "red_glazed_terracotta",
+        "black_glazed_terracotta"
+      ]
+    },
+    "ConcretePowderBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_concrete_powder",
+        "orange_concrete_powder",
+        "magenta_concrete_powder",
+        "light_blue_concrete_powder",
+        "yellow_concrete_powder",
+        "lime_concrete_powder",
+        "pink_concrete_powder",
+        "gray_concrete_powder",
+        "light_gray_concrete_powder",
+        "cyan_concrete_powder",
+        "purple_concrete_powder",
+        "blue_concrete_powder",
+        "brown_concrete_powder",
+        "green_concrete_powder",
+        "red_concrete_powder",
+        "black_concrete_powder"
+      ]
+    },
+    "KelpBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "kelp"
+      ]
+    },
+    "KelpPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "kelp_plant"
+      ]
+    },
+    "TurtleEggBlock": {
+      "implemented": true,
+      "todos": [
+        "(environment-attributes): replace this inline curve with a single",
+        "(turtle-entity): spawn one baby Turtle per egg here once the",
+        "(zombie-family): widen this to the whole zombie set (a shared"
+      ],
+      "entries": [
+        "turtle_egg"
+      ]
+    },
+    "SnifferEggBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sniffer_egg"
+      ]
+    },
+    "DriedGhastBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "dried_ghast"
+      ]
+    },
+    "CoralBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tube_coral_block",
+        "brain_coral_block",
+        "bubble_coral_block",
+        "fire_coral_block",
+        "horn_coral_block"
+      ]
+    },
+    "BaseCoralPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dead_tube_coral",
+        "dead_brain_coral",
+        "dead_bubble_coral",
+        "dead_fire_coral",
+        "dead_horn_coral"
+      ]
+    },
+    "CoralPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tube_coral",
+        "brain_coral",
+        "bubble_coral",
+        "fire_coral",
+        "horn_coral"
+      ]
+    },
+    "BaseCoralFanBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dead_tube_coral_fan",
+        "dead_brain_coral_fan",
+        "dead_bubble_coral_fan",
+        "dead_fire_coral_fan",
+        "dead_horn_coral_fan"
+      ]
+    },
+    "CoralFanBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tube_coral_fan",
+        "brain_coral_fan",
+        "bubble_coral_fan",
+        "fire_coral_fan",
+        "horn_coral_fan"
+      ]
+    },
+    "BaseCoralWallFanBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "dead_tube_coral_wall_fan",
+        "dead_brain_coral_wall_fan",
+        "dead_bubble_coral_wall_fan",
+        "dead_fire_coral_wall_fan",
+        "dead_horn_coral_wall_fan"
+      ]
+    },
+    "CoralWallFanBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tube_coral_wall_fan",
+        "brain_coral_wall_fan",
+        "bubble_coral_wall_fan",
+        "fire_coral_wall_fan",
+        "horn_coral_wall_fan"
+      ]
+    },
+    "SeaPickleBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sea_pickle"
+      ]
+    },
+    "HalfTransparentBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "blue_ice"
+      ]
+    },
+    "ConduitBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "conduit"
+      ]
+    },
+    "BambooSaplingBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "bamboo_sapling"
+      ]
+    },
+    "BambooStalkBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "bamboo"
+      ]
+    },
+    "BubbleColumnBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "bubble_column"
+      ]
+    },
+    "ScaffoldingBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "scaffolding"
+      ]
+    },
+    "LoomBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "loom"
+      ]
+    },
+    "BarrelBlock": {
+      "implemented": true,
+      "todos": [
+        "Anger nearby piglins (PiglinAi.angerNearbyPiglins)",
+        "Implement ContainerOpenersCounter to track open state, play sounds, and update OPEN block property. Requires scheduled block ticks (scheduleTick) for recheck functionality. See vanilla BarrelBlockEntity and ContainerOpenersCounter.",
+        "Preserve vanilla access ordering so loot-generation contention"
+      ],
+      "entries": [
+        "barrel"
+      ]
+    },
+    "SmokerBlock": {
+      "implemented": true,
+      "todos": [
+        "Handle preparation failures without reporting an empty inventory."
+      ],
+      "entries": [
+        "smoker"
+      ]
+    },
+    "BlastFurnaceBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "blast_furnace"
+      ]
+    },
+    "CartographyTableBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "cartography_table"
+      ]
+    },
+    "GrindstoneBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "grindstone"
+      ]
+    },
+    "LecternBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "lectern"
+      ]
+    },
+    "SmithingTableBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "smithing_table"
+      ]
+    },
+    "StonecutterBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "stonecutter"
+      ]
+    },
+    "BellBlock": {
+      "implemented": true,
+      "todos": [
+        "Notify villagers when the villager AI is fully implemented."
+      ],
+      "entries": [
+        "bell"
+      ]
+    },
+    "LanternBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lantern",
+        "soul_lantern",
+        "waxed_copper_lantern",
+        "waxed_exposed_copper_lantern",
+        "waxed_weathered_copper_lantern",
+        "waxed_oxidized_copper_lantern"
+      ]
+    },
+    "WeatheringLanternBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_lantern",
+        "exposed_copper_lantern",
+        "weathered_copper_lantern",
+        "oxidized_copper_lantern"
+      ]
+    },
+    "CampfireBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "campfire",
+        "soul_campfire"
+      ]
+    },
+    "SweetBerryBushBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sweet_berry_bush"
+      ]
+    },
+    "NyliumBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "warped_nylium",
+        "crimson_nylium"
+      ]
+    },
+    "NetherFungusBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "warped_fungus",
+        "crimson_fungus"
+      ]
+    },
+    "NetherRootsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "warped_roots",
+        "crimson_roots"
+      ]
+    },
+    "NetherSproutsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "nether_sprouts"
+      ]
+    },
+    "WeepingVinesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "weeping_vines"
+      ]
+    },
+    "WeepingVinesPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "weeping_vines_plant"
+      ]
+    },
+    "TwistingVinesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "twisting_vines"
+      ]
+    },
+    "TwistingVinesPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "twisting_vines_plant"
+      ]
+    },
+    "StructureBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "structure_block"
+      ]
+    },
+    "JigsawBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "jigsaw"
+      ]
+    },
+    "TestBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "test_block"
+      ]
+    },
+    "TestInstanceBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "test_instance_block"
+      ]
+    },
+    "ComposterBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "composter"
+      ]
+    },
+    "TargetBlock": {
+      "implemented": true,
+      "todos": [
+        "The advancement criterion awaits Steel's shared advancement foundations."
+      ],
+      "entries": [
+        "target"
+      ]
+    },
+    "BeehiveBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement full vanilla beehive interactions, bee release, smoke/fire handling, loot/data components, and ticking."
+      ],
+      "entries": [
+        "bee_nest",
+        "beehive"
+      ]
+    },
+    "HoneyBlock": {
+      "implemented": true,
+      "todos": [
+        "Award the honey-block slide advancement once advancements exist."
+      ],
+      "entries": [
+        "honey_block"
+      ]
+    },
+    "CryingObsidianBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "crying_obsidian"
+      ]
+    },
+    "RespawnAnchorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "respawn_anchor"
+      ]
+    },
+    "CandleBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "candle",
+        "white_candle",
+        "orange_candle",
+        "magenta_candle",
+        "light_blue_candle",
+        "yellow_candle",
+        "lime_candle",
+        "pink_candle",
+        "gray_candle",
+        "light_gray_candle",
+        "cyan_candle",
+        "purple_candle",
+        "blue_candle",
+        "brown_candle",
+        "green_candle",
+        "red_candle",
+        "black_candle"
+      ]
+    },
+    "CandleCakeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "candle_cake",
+        "white_candle_cake",
+        "orange_candle_cake",
+        "magenta_candle_cake",
+        "light_blue_candle_cake",
+        "yellow_candle_cake",
+        "lime_candle_cake",
+        "pink_candle_cake",
+        "gray_candle_cake",
+        "light_gray_candle_cake",
+        "cyan_candle_cake",
+        "purple_candle_cake",
+        "blue_candle_cake",
+        "brown_candle_cake",
+        "green_candle_cake",
+        "red_candle_cake",
+        "black_candle_cake"
+      ]
+    },
+    "AmethystBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "amethyst_block"
+      ]
+    },
+    "BuddingAmethystBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "budding_amethyst"
+      ]
+    },
+    "AmethystClusterBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "amethyst_cluster",
+        "large_amethyst_bud",
+        "medium_amethyst_bud",
+        "small_amethyst_bud"
+      ]
+    },
+    "PotentSulfurBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "potent_sulfur"
+      ]
+    },
+    "TintedGlassBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "tinted_glass"
+      ]
+    },
+    "PowderSnowBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "powder_snow"
+      ]
+    },
+    "SculkSensorBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sculk_sensor"
+      ]
+    },
+    "CalibratedSculkSensorBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "calibrated_sculk_sensor"
+      ]
+    },
+    "SculkBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sculk"
+      ]
+    },
+    "SculkVeinBlock": {
+      "implemented": true,
+      "todos": [
+        ".",
+        "Implement sculk spread, and charge handling."
+      ],
+      "entries": [
+        "sculk_vein"
+      ]
+    },
+    "SculkCatalystBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sculk_catalyst"
+      ]
+    },
+    "SculkShriekerBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sculk_shrieker"
+      ]
+    },
+    "WeatheringCopperFullBlock": {
+      "implemented": true,
+      "todos": [
+        "Add weathering support for lanterns, chests, golem statues, and lightning rods."
+      ],
+      "entries": [
+        "copper_block",
+        "exposed_copper",
+        "weathered_copper",
+        "oxidized_copper",
+        "cut_copper",
+        "exposed_cut_copper",
+        "weathered_cut_copper",
+        "oxidized_cut_copper",
+        "chiseled_copper",
+        "exposed_chiseled_copper",
+        "weathered_chiseled_copper",
+        "oxidized_chiseled_copper"
+      ]
+    },
+    "WeatheringCopperStairBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cut_copper_stairs",
+        "exposed_cut_copper_stairs",
+        "weathered_cut_copper_stairs",
+        "oxidized_cut_copper_stairs"
+      ]
+    },
+    "WeatheringCopperSlabBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cut_copper_slab",
+        "exposed_cut_copper_slab",
+        "weathered_cut_copper_slab",
+        "oxidized_cut_copper_slab"
+      ]
+    },
+    "WeatheringCopperDoorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_door",
+        "exposed_copper_door",
+        "weathered_copper_door",
+        "oxidized_copper_door"
+      ]
+    },
+    "WeatheringCopperTrapDoorBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_trapdoor",
+        "exposed_copper_trapdoor",
+        "weathered_copper_trapdoor",
+        "oxidized_copper_trapdoor"
+      ]
+    },
+    "WeatheringCopperGrateBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_grate",
+        "exposed_copper_grate",
+        "weathered_copper_grate",
+        "oxidized_copper_grate"
+      ]
+    },
+    "WaterloggedTransparentBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "waxed_copper_grate",
+        "waxed_exposed_copper_grate",
+        "waxed_weathered_copper_grate",
+        "waxed_oxidized_copper_grate"
+      ]
+    },
+    "WeatheringCopperBulbBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "copper_bulb",
+        "exposed_copper_bulb",
+        "weathered_copper_bulb",
+        "oxidized_copper_bulb"
+      ]
+    },
+    "CopperBulbBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "waxed_copper_bulb",
+        "waxed_exposed_copper_bulb",
+        "waxed_weathered_copper_bulb",
+        "waxed_oxidized_copper_bulb"
+      ]
+    },
+    "WeatheringCopperChestBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement weathering random ticks skipping right halves and chests with active viewers",
+        "Expose the weathering age to neighboring copper blocks through the shared capability",
+        "Resolve facing waterlogging and doublechest placement (including secondary use)",
+        "Normalize connected halves to the least oxidized state and reconcile waxing"
+      ],
+      "entries": [
+        "copper_chest",
+        "exposed_copper_chest",
+        "weathered_copper_chest",
+        "oxidized_copper_chest"
+      ]
+    },
+    "CopperChestBlock": {
+      "implemented": true,
+      "todos": [
+        "Create the chest block entity with inventory loot table lock and custom name support",
+        "Combine connected halves into one container/ menu and check blocks and sitting cats above them",
+        "Open the chest menu award OPEN_CHEST and anger nearby piglins on interaction",
+        "Track viewers recheck them on scheduled ticks and synchronize opening through block events",
+        "Use the extracted open or close sounds for each copper chest variant",
+        "Expose container fullness to comparators and update neighbors after removal",
+        "Reject pathfinding through copper chests for every path computation type",
+        "Support facing rotation and mirroring for structure transforms",
+        "Provide copperblock conversion with connected half and oxidation normalization",
+        "Resolve facing waterlogging and doublechest placement (including secondary use)",
+        "Normalize connected halves to the least oxidized state and reconcile waxing"
+      ],
+      "entries": [
+        "waxed_copper_chest",
+        "waxed_exposed_copper_chest",
+        "waxed_weathered_copper_chest",
+        "waxed_oxidized_copper_chest"
+      ]
+    },
+    "WeatheringCopperGolemStatueBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "copper_golem_statue",
+        "exposed_copper_golem_statue",
+        "weathered_copper_golem_statue",
+        "oxidized_copper_golem_statue"
+      ]
+    },
+    "CopperGolemStatueBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "waxed_copper_golem_statue",
+        "waxed_exposed_copper_golem_statue",
+        "waxed_weathered_copper_golem_statue",
+        "waxed_oxidized_copper_golem_statue"
+      ]
+    },
+    "WeatheringLightningRodBlock": {
+      "implemented": true,
+      "todos": [
+        "override onLightningStrike() once it gets implemented"
+      ],
+      "entries": [
+        "lightning_rod",
+        "exposed_lightning_rod",
+        "weathered_lightning_rod",
+        "oxidized_lightning_rod"
+      ]
+    },
+    "LightningRodBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "waxed_lightning_rod",
+        "waxed_exposed_lightning_rod",
+        "waxed_weathered_lightning_rod",
+        "waxed_oxidized_lightning_rod"
+      ]
+    },
+    "PointedDripstoneBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pointed_dripstone"
+      ]
+    },
+    "SulfurSpikeBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sulfur_spike"
+      ]
+    },
+    "CaveVinesBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cave_vines"
+      ]
+    },
+    "CaveVinesPlantBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cave_vines_plant"
+      ]
+    },
+    "SporeBlossomBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "spore_blossom"
+      ]
+    },
+    "AzaleaBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "azalea",
+        "flowering_azalea"
+      ]
+    },
+    "CarpetBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "moss_carpet"
+      ]
+    },
+    "FlowerBedBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pink_petals",
+        "wildflowers"
+      ]
+    },
+    "LeafLitterBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "leaf_litter"
+      ]
+    },
+    "BonemealableFeaturePlacerBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "moss_block",
+        "pale_moss_block"
+      ]
+    },
+    "BigDripleafBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "big_dripleaf"
+      ]
+    },
+    "BigDripleafStemBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "big_dripleaf_stem"
+      ]
+    },
+    "SmallDripleafBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "small_dripleaf"
+      ]
+    },
+    "HangingRootsBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "hanging_roots"
+      ]
+    },
+    "RootedDirtBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "rooted_dirt"
+      ]
+    },
+    "MudBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mud"
+      ]
+    },
+    "InfestedRotatedPillarBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "infested_deepslate"
+      ]
+    },
+    "FrogspawnBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "frogspawn"
+      ]
+    },
+    "DecoratedPotBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "decorated_pot"
+      ]
+    },
+    "CrafterBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "crafter"
+      ]
+    },
+    "TrialSpawnerBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "trial_spawner"
+      ]
+    },
+    "VaultBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "vault"
+      ]
+    },
+    "HeavyCoreBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "heavy_core"
+      ]
+    },
+    "MossyCarpetBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pale_moss_carpet"
+      ]
+    },
+    "HangingMossBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pale_hanging_moss"
+      ]
+    },
+    "EyeblossomBlock": {
+      "implemented": true,
+      "todos": [
+        "Implement eyeblossom day/night transforms, sounds, particles, and bee effects"
+      ],
+      "entries": [
+        "open_eyeblossom",
+        "closed_eyeblossom"
+      ]
+    },
+    "FireflyBushBlock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "firefly_bush"
+      ]
+    }
+  },
+  "items": {
+    "AirItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "air"
+      ]
+    },
+    "BlockItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "stone",
+        "granite",
+        "polished_granite",
+        "diorite",
+        "polished_diorite",
+        "andesite",
+        "polished_andesite",
+        "deepslate",
+        "cobbled_deepslate",
+        "polished_deepslate",
+        "calcite",
+        "tuff",
+        "tuff_slab",
+        "tuff_stairs",
+        "tuff_wall",
+        "chiseled_tuff",
+        "polished_tuff",
+        "polished_tuff_slab",
+        "polished_tuff_stairs",
+        "polished_tuff_wall",
+        "tuff_bricks",
+        "tuff_brick_slab",
+        "tuff_brick_stairs",
+        "tuff_brick_wall",
+        "chiseled_tuff_bricks",
+        "sulfur",
+        "potent_sulfur",
+        "sulfur_slab",
+        "sulfur_stairs",
+        "sulfur_wall",
+        "polished_sulfur",
+        "polished_sulfur_slab",
+        "polished_sulfur_stairs",
+        "polished_sulfur_wall",
+        "sulfur_bricks",
+        "sulfur_brick_slab",
+        "sulfur_brick_stairs",
+        "sulfur_brick_wall",
+        "chiseled_sulfur",
+        "cinnabar",
+        "cinnabar_slab",
+        "cinnabar_stairs",
+        "cinnabar_wall",
+        "polished_cinnabar",
+        "polished_cinnabar_slab",
+        "polished_cinnabar_stairs",
+        "polished_cinnabar_wall",
+        "cinnabar_bricks",
+        "cinnabar_brick_slab",
+        "cinnabar_brick_stairs",
+        "cinnabar_brick_wall",
+        "chiseled_cinnabar",
+        "dripstone_block",
+        "grass_block",
+        "dirt",
+        "coarse_dirt",
+        "podzol",
+        "rooted_dirt",
+        "mud",
+        "crimson_nylium",
+        "warped_nylium",
+        "cobblestone",
+        "oak_planks",
+        "spruce_planks",
+        "birch_planks",
+        "jungle_planks",
+        "acacia_planks",
+        "cherry_planks",
+        "dark_oak_planks",
+        "pale_oak_planks",
+        "mangrove_planks",
+        "poplar_planks",
+        "bamboo_planks",
+        "crimson_planks",
+        "warped_planks",
+        "bamboo_mosaic",
+        "oak_sapling",
+        "spruce_sapling",
+        "birch_sapling",
+        "jungle_sapling",
+        "acacia_sapling",
+        "cherry_sapling",
+        "dark_oak_sapling",
+        "pale_oak_sapling",
+        "mangrove_propagule",
+        "poplar_sapling",
+        "bedrock",
+        "sand",
+        "suspicious_sand",
+        "suspicious_gravel",
+        "red_sand",
+        "gravel",
+        "coal_ore",
+        "deepslate_coal_ore",
+        "iron_ore",
+        "deepslate_iron_ore",
+        "copper_ore",
+        "deepslate_copper_ore",
+        "gold_ore",
+        "deepslate_gold_ore",
+        "redstone_ore",
+        "deepslate_redstone_ore",
+        "emerald_ore",
+        "deepslate_emerald_ore",
+        "lapis_ore",
+        "deepslate_lapis_ore",
+        "diamond_ore",
+        "deepslate_diamond_ore",
+        "nether_gold_ore",
+        "nether_quartz_ore",
+        "ancient_debris",
+        "coal_block",
+        "raw_iron_block",
+        "raw_copper_block",
+        "raw_gold_block",
+        "heavy_core",
+        "amethyst_block",
+        "budding_amethyst",
+        "iron_block",
+        "copper_block",
+        "exposed_copper",
+        "weathered_copper",
+        "oxidized_copper",
+        "waxed_copper_block",
+        "waxed_exposed_copper",
+        "waxed_weathered_copper",
+        "waxed_oxidized_copper",
+        "gold_block",
+        "diamond_block",
+        "netherite_block",
+        "chiseled_copper",
+        "exposed_chiseled_copper",
+        "weathered_chiseled_copper",
+        "oxidized_chiseled_copper",
+        "waxed_chiseled_copper",
+        "waxed_exposed_chiseled_copper",
+        "waxed_weathered_chiseled_copper",
+        "waxed_oxidized_chiseled_copper",
+        "cut_copper",
+        "exposed_cut_copper",
+        "weathered_cut_copper",
+        "oxidized_cut_copper",
+        "waxed_cut_copper",
+        "waxed_exposed_cut_copper",
+        "waxed_weathered_cut_copper",
+        "waxed_oxidized_cut_copper",
+        "cut_copper_stairs",
+        "exposed_cut_copper_stairs",
+        "weathered_cut_copper_stairs",
+        "oxidized_cut_copper_stairs",
+        "waxed_cut_copper_stairs",
+        "waxed_exposed_cut_copper_stairs",
+        "waxed_weathered_cut_copper_stairs",
+        "waxed_oxidized_cut_copper_stairs",
+        "cut_copper_slab",
+        "exposed_cut_copper_slab",
+        "weathered_cut_copper_slab",
+        "oxidized_cut_copper_slab",
+        "waxed_cut_copper_slab",
+        "waxed_exposed_cut_copper_slab",
+        "waxed_weathered_cut_copper_slab",
+        "waxed_oxidized_cut_copper_slab",
+        "oak_log",
+        "spruce_log",
+        "birch_log",
+        "jungle_log",
+        "acacia_log",
+        "cherry_log",
+        "pale_oak_log",
+        "dark_oak_log",
+        "mangrove_log",
+        "poplar_log",
+        "mangrove_roots",
+        "muddy_mangrove_roots",
+        "crimson_stem",
+        "warped_stem",
+        "bamboo_block",
+        "stripped_oak_log",
+        "stripped_spruce_log",
+        "stripped_birch_log",
+        "stripped_jungle_log",
+        "stripped_acacia_log",
+        "stripped_cherry_log",
+        "stripped_dark_oak_log",
+        "stripped_pale_oak_log",
+        "stripped_mangrove_log",
+        "stripped_poplar_log",
+        "stripped_crimson_stem",
+        "stripped_warped_stem",
+        "stripped_oak_wood",
+        "stripped_spruce_wood",
+        "stripped_birch_wood",
+        "stripped_jungle_wood",
+        "stripped_acacia_wood",
+        "stripped_cherry_wood",
+        "stripped_dark_oak_wood",
+        "stripped_pale_oak_wood",
+        "stripped_mangrove_wood",
+        "stripped_poplar_wood",
+        "stripped_crimson_hyphae",
+        "stripped_warped_hyphae",
+        "stripped_bamboo_block",
+        "oak_wood",
+        "spruce_wood",
+        "birch_wood",
+        "jungle_wood",
+        "acacia_wood",
+        "cherry_wood",
+        "pale_oak_wood",
+        "dark_oak_wood",
+        "mangrove_wood",
+        "poplar_wood",
+        "crimson_hyphae",
+        "warped_hyphae",
+        "oak_leaves",
+        "spruce_leaves",
+        "birch_leaves",
+        "jungle_leaves",
+        "acacia_leaves",
+        "cherry_leaves",
+        "dark_oak_leaves",
+        "pale_oak_leaves",
+        "mangrove_leaves",
+        "red_poplar_leaves",
+        "orange_poplar_leaves",
+        "yellow_poplar_leaves",
+        "azalea_leaves",
+        "flowering_azalea_leaves",
+        "sponge",
+        "wet_sponge",
+        "glass",
+        "tinted_glass",
+        "lapis_block",
+        "sandstone",
+        "chiseled_sandstone",
+        "cut_sandstone",
+        "cobweb",
+        "short_grass",
+        "fern",
+        "bush",
+        "red_shrub",
+        "azalea",
+        "flowering_azalea",
+        "dead_bush",
+        "firefly_bush",
+        "short_dry_grass",
+        "tall_dry_grass",
+        "seagrass",
+        "sea_pickle",
+        "white_wool",
+        "orange_wool",
+        "magenta_wool",
+        "light_blue_wool",
+        "yellow_wool",
+        "lime_wool",
+        "pink_wool",
+        "gray_wool",
+        "light_gray_wool",
+        "cyan_wool",
+        "purple_wool",
+        "blue_wool",
+        "brown_wool",
+        "green_wool",
+        "red_wool",
+        "black_wool",
+        "white_wool_stairs",
+        "orange_wool_stairs",
+        "magenta_wool_stairs",
+        "light_blue_wool_stairs",
+        "yellow_wool_stairs",
+        "lime_wool_stairs",
+        "pink_wool_stairs",
+        "gray_wool_stairs",
+        "light_gray_wool_stairs",
+        "cyan_wool_stairs",
+        "purple_wool_stairs",
+        "blue_wool_stairs",
+        "brown_wool_stairs",
+        "green_wool_stairs",
+        "red_wool_stairs",
+        "black_wool_stairs",
+        "white_wool_slab",
+        "orange_wool_slab",
+        "magenta_wool_slab",
+        "light_blue_wool_slab",
+        "yellow_wool_slab",
+        "lime_wool_slab",
+        "pink_wool_slab",
+        "gray_wool_slab",
+        "light_gray_wool_slab",
+        "cyan_wool_slab",
+        "purple_wool_slab",
+        "blue_wool_slab",
+        "brown_wool_slab",
+        "green_wool_slab",
+        "red_wool_slab",
+        "black_wool_slab",
+        "dandelion",
+        "golden_dandelion",
+        "open_eyeblossom",
+        "closed_eyeblossom",
+        "poppy",
+        "blue_orchid",
+        "allium",
+        "azure_bluet",
+        "red_tulip",
+        "orange_tulip",
+        "white_tulip",
+        "pink_tulip",
+        "oxeye_daisy",
+        "cornflower",
+        "lily_of_the_valley",
+        "wither_rose",
+        "torchflower",
+        "pitcher_plant",
+        "spore_blossom",
+        "brown_mushroom",
+        "red_mushroom",
+        "shelf_mushroom",
+        "crimson_fungus",
+        "warped_fungus",
+        "crimson_roots",
+        "warped_roots",
+        "nether_sprouts",
+        "weeping_vines",
+        "twisting_vines",
+        "sugar_cane",
+        "kelp",
+        "pink_petals",
+        "wildflowers",
+        "leaf_litter",
+        "moss_carpet",
+        "moss_block",
+        "pale_moss_carpet",
+        "pale_hanging_moss",
+        "pale_moss_block",
+        "hanging_roots",
+        "big_dripleaf",
+        "bamboo",
+        "oak_slab",
+        "spruce_slab",
+        "birch_slab",
+        "jungle_slab",
+        "acacia_slab",
+        "cherry_slab",
+        "dark_oak_slab",
+        "pale_oak_slab",
+        "mangrove_slab",
+        "poplar_slab",
+        "bamboo_slab",
+        "bamboo_mosaic_slab",
+        "crimson_slab",
+        "warped_slab",
+        "stone_slab",
+        "smooth_stone_slab",
+        "sandstone_slab",
+        "cut_sandstone_slab",
+        "petrified_oak_slab",
+        "cobblestone_slab",
+        "brick_slab",
+        "stone_brick_slab",
+        "mud_brick_slab",
+        "nether_brick_slab",
+        "quartz_slab",
+        "red_sandstone_slab",
+        "cut_red_sandstone_slab",
+        "purpur_slab",
+        "prismarine_slab",
+        "prismarine_brick_slab",
+        "dark_prismarine_slab",
+        "smooth_quartz",
+        "smooth_red_sandstone",
+        "smooth_sandstone",
+        "smooth_stone",
+        "bricks",
+        "acacia_shelf",
+        "bamboo_shelf",
+        "birch_shelf",
+        "cherry_shelf",
+        "crimson_shelf",
+        "dark_oak_shelf",
+        "jungle_shelf",
+        "mangrove_shelf",
+        "poplar_shelf",
+        "oak_shelf",
+        "pale_oak_shelf",
+        "spruce_shelf",
+        "warped_shelf",
+        "bookshelf",
+        "chiseled_bookshelf",
+        "decorated_pot",
+        "mossy_cobblestone",
+        "obsidian",
+        "end_rod",
+        "chorus_plant",
+        "chorus_flower",
+        "purpur_block",
+        "purpur_pillar",
+        "purpur_stairs",
+        "spawner",
+        "creaking_heart",
+        "chest",
+        "crafting_table",
+        "farmland",
+        "furnace",
+        "ladder",
+        "cobblestone_stairs",
+        "snow",
+        "ice",
+        "snow_block",
+        "cactus",
+        "cactus_flower",
+        "clay",
+        "jukebox",
+        "oak_fence",
+        "spruce_fence",
+        "birch_fence",
+        "jungle_fence",
+        "acacia_fence",
+        "cherry_fence",
+        "dark_oak_fence",
+        "pale_oak_fence",
+        "mangrove_fence",
+        "poplar_fence",
+        "bamboo_fence",
+        "crimson_fence",
+        "warped_fence",
+        "pumpkin",
+        "carved_pumpkin",
+        "jack_o_lantern",
+        "netherrack",
+        "soul_sand",
+        "soul_soil",
+        "basalt",
+        "polished_basalt",
+        "smooth_basalt",
+        "glowstone",
+        "infested_stone",
+        "infested_cobblestone",
+        "infested_stone_bricks",
+        "infested_mossy_stone_bricks",
+        "infested_cracked_stone_bricks",
+        "infested_chiseled_stone_bricks",
+        "infested_deepslate",
+        "stone_bricks",
+        "mossy_stone_bricks",
+        "cracked_stone_bricks",
+        "chiseled_stone_bricks",
+        "packed_mud",
+        "mud_bricks",
+        "deepslate_bricks",
+        "cracked_deepslate_bricks",
+        "deepslate_tiles",
+        "cracked_deepslate_tiles",
+        "chiseled_deepslate",
+        "reinforced_deepslate",
+        "brown_mushroom_block",
+        "red_mushroom_block",
+        "mushroom_stem",
+        "iron_bars",
+        "copper_bars",
+        "exposed_copper_bars",
+        "weathered_copper_bars",
+        "oxidized_copper_bars",
+        "waxed_copper_bars",
+        "waxed_exposed_copper_bars",
+        "waxed_weathered_copper_bars",
+        "waxed_oxidized_copper_bars",
+        "iron_chain",
+        "copper_chain",
+        "exposed_copper_chain",
+        "weathered_copper_chain",
+        "oxidized_copper_chain",
+        "waxed_copper_chain",
+        "waxed_exposed_copper_chain",
+        "waxed_weathered_copper_chain",
+        "waxed_oxidized_copper_chain",
+        "glass_pane",
+        "melon",
+        "vine",
+        "glow_lichen",
+        "resin_clump",
+        "resin_block",
+        "resin_bricks",
+        "resin_brick_stairs",
+        "resin_brick_slab",
+        "resin_brick_wall",
+        "chiseled_resin_bricks",
+        "brick_stairs",
+        "stone_brick_stairs",
+        "mud_brick_stairs",
+        "mycelium",
+        "nether_bricks",
+        "cracked_nether_bricks",
+        "chiseled_nether_bricks",
+        "nether_brick_fence",
+        "nether_brick_stairs",
+        "sculk",
+        "sculk_vein",
+        "sculk_catalyst",
+        "sculk_shrieker",
+        "enchanting_table",
+        "end_portal_frame",
+        "end_stone",
+        "end_stone_bricks",
+        "dragon_egg",
+        "sandstone_stairs",
+        "ender_chest",
+        "emerald_block",
+        "oak_stairs",
+        "spruce_stairs",
+        "birch_stairs",
+        "jungle_stairs",
+        "acacia_stairs",
+        "cherry_stairs",
+        "dark_oak_stairs",
+        "pale_oak_stairs",
+        "mangrove_stairs",
+        "poplar_stairs",
+        "bamboo_stairs",
+        "bamboo_mosaic_stairs",
+        "crimson_stairs",
+        "warped_stairs",
+        "beacon",
+        "cobblestone_wall",
+        "mossy_cobblestone_wall",
+        "brick_wall",
+        "prismarine_wall",
+        "red_sandstone_wall",
+        "mossy_stone_brick_wall",
+        "granite_wall",
+        "stone_brick_wall",
+        "mud_brick_wall",
+        "nether_brick_wall",
+        "andesite_wall",
+        "red_nether_brick_wall",
+        "sandstone_wall",
+        "end_stone_brick_wall",
+        "diorite_wall",
+        "blackstone_wall",
+        "polished_blackstone_wall",
+        "polished_blackstone_brick_wall",
+        "cobbled_deepslate_wall",
+        "polished_deepslate_wall",
+        "deepslate_brick_wall",
+        "deepslate_tile_wall",
+        "anvil",
+        "chipped_anvil",
+        "damaged_anvil",
+        "chiseled_quartz_block",
+        "quartz_block",
+        "quartz_bricks",
+        "quartz_pillar",
+        "quartz_stairs",
+        "white_terracotta",
+        "orange_terracotta",
+        "magenta_terracotta",
+        "light_blue_terracotta",
+        "yellow_terracotta",
+        "lime_terracotta",
+        "pink_terracotta",
+        "gray_terracotta",
+        "light_gray_terracotta",
+        "cyan_terracotta",
+        "purple_terracotta",
+        "blue_terracotta",
+        "brown_terracotta",
+        "green_terracotta",
+        "red_terracotta",
+        "black_terracotta",
+        "barrier",
+        "light",
+        "hay_block",
+        "white_carpet",
+        "orange_carpet",
+        "magenta_carpet",
+        "light_blue_carpet",
+        "yellow_carpet",
+        "lime_carpet",
+        "pink_carpet",
+        "gray_carpet",
+        "light_gray_carpet",
+        "cyan_carpet",
+        "purple_carpet",
+        "blue_carpet",
+        "brown_carpet",
+        "green_carpet",
+        "red_carpet",
+        "black_carpet",
+        "terracotta",
+        "packed_ice",
+        "dirt_path",
+        "white_stained_glass",
+        "orange_stained_glass",
+        "magenta_stained_glass",
+        "light_blue_stained_glass",
+        "yellow_stained_glass",
+        "lime_stained_glass",
+        "pink_stained_glass",
+        "gray_stained_glass",
+        "light_gray_stained_glass",
+        "cyan_stained_glass",
+        "purple_stained_glass",
+        "blue_stained_glass",
+        "brown_stained_glass",
+        "green_stained_glass",
+        "red_stained_glass",
+        "black_stained_glass",
+        "white_stained_glass_pane",
+        "orange_stained_glass_pane",
+        "magenta_stained_glass_pane",
+        "light_blue_stained_glass_pane",
+        "yellow_stained_glass_pane",
+        "lime_stained_glass_pane",
+        "pink_stained_glass_pane",
+        "gray_stained_glass_pane",
+        "light_gray_stained_glass_pane",
+        "cyan_stained_glass_pane",
+        "purple_stained_glass_pane",
+        "blue_stained_glass_pane",
+        "brown_stained_glass_pane",
+        "green_stained_glass_pane",
+        "red_stained_glass_pane",
+        "black_stained_glass_pane",
+        "prismarine",
+        "prismarine_bricks",
+        "dark_prismarine",
+        "prismarine_stairs",
+        "prismarine_brick_stairs",
+        "dark_prismarine_stairs",
+        "sea_lantern",
+        "red_sandstone",
+        "chiseled_red_sandstone",
+        "cut_red_sandstone",
+        "red_sandstone_stairs",
+        "magma_block",
+        "nether_wart_block",
+        "warped_wart_block",
+        "red_nether_bricks",
+        "bone_block",
+        "structure_void",
+        "shulker_box",
+        "white_shulker_box",
+        "orange_shulker_box",
+        "magenta_shulker_box",
+        "light_blue_shulker_box",
+        "yellow_shulker_box",
+        "lime_shulker_box",
+        "pink_shulker_box",
+        "gray_shulker_box",
+        "light_gray_shulker_box",
+        "cyan_shulker_box",
+        "purple_shulker_box",
+        "blue_shulker_box",
+        "brown_shulker_box",
+        "green_shulker_box",
+        "red_shulker_box",
+        "black_shulker_box",
+        "white_glazed_terracotta",
+        "orange_glazed_terracotta",
+        "magenta_glazed_terracotta",
+        "light_blue_glazed_terracotta",
+        "yellow_glazed_terracotta",
+        "lime_glazed_terracotta",
+        "pink_glazed_terracotta",
+        "gray_glazed_terracotta",
+        "light_gray_glazed_terracotta",
+        "cyan_glazed_terracotta",
+        "purple_glazed_terracotta",
+        "blue_glazed_terracotta",
+        "brown_glazed_terracotta",
+        "green_glazed_terracotta",
+        "red_glazed_terracotta",
+        "black_glazed_terracotta",
+        "white_concrete",
+        "orange_concrete",
+        "magenta_concrete",
+        "light_blue_concrete",
+        "yellow_concrete",
+        "lime_concrete",
+        "pink_concrete",
+        "gray_concrete",
+        "light_gray_concrete",
+        "cyan_concrete",
+        "purple_concrete",
+        "blue_concrete",
+        "brown_concrete",
+        "green_concrete",
+        "red_concrete",
+        "black_concrete",
+        "white_concrete_stairs",
+        "orange_concrete_stairs",
+        "magenta_concrete_stairs",
+        "light_blue_concrete_stairs",
+        "yellow_concrete_stairs",
+        "lime_concrete_stairs",
+        "pink_concrete_stairs",
+        "gray_concrete_stairs",
+        "light_gray_concrete_stairs",
+        "cyan_concrete_stairs",
+        "purple_concrete_stairs",
+        "blue_concrete_stairs",
+        "brown_concrete_stairs",
+        "green_concrete_stairs",
+        "red_concrete_stairs",
+        "black_concrete_stairs",
+        "white_concrete_slab",
+        "orange_concrete_slab",
+        "magenta_concrete_slab",
+        "light_blue_concrete_slab",
+        "yellow_concrete_slab",
+        "lime_concrete_slab",
+        "pink_concrete_slab",
+        "gray_concrete_slab",
+        "light_gray_concrete_slab",
+        "cyan_concrete_slab",
+        "purple_concrete_slab",
+        "blue_concrete_slab",
+        "brown_concrete_slab",
+        "green_concrete_slab",
+        "red_concrete_slab",
+        "black_concrete_slab",
+        "white_concrete_powder",
+        "orange_concrete_powder",
+        "magenta_concrete_powder",
+        "light_blue_concrete_powder",
+        "yellow_concrete_powder",
+        "lime_concrete_powder",
+        "pink_concrete_powder",
+        "gray_concrete_powder",
+        "light_gray_concrete_powder",
+        "cyan_concrete_powder",
+        "purple_concrete_powder",
+        "blue_concrete_powder",
+        "brown_concrete_powder",
+        "green_concrete_powder",
+        "red_concrete_powder",
+        "black_concrete_powder",
+        "turtle_egg",
+        "sniffer_egg",
+        "dried_ghast",
+        "dead_tube_coral_block",
+        "dead_brain_coral_block",
+        "dead_bubble_coral_block",
+        "dead_fire_coral_block",
+        "dead_horn_coral_block",
+        "tube_coral_block",
+        "brain_coral_block",
+        "bubble_coral_block",
+        "fire_coral_block",
+        "horn_coral_block",
+        "tube_coral",
+        "brain_coral",
+        "bubble_coral",
+        "fire_coral",
+        "horn_coral",
+        "dead_brain_coral",
+        "dead_bubble_coral",
+        "dead_fire_coral",
+        "dead_horn_coral",
+        "dead_tube_coral",
+        "blue_ice",
+        "conduit",
+        "polished_granite_stairs",
+        "smooth_red_sandstone_stairs",
+        "mossy_stone_brick_stairs",
+        "polished_diorite_stairs",
+        "mossy_cobblestone_stairs",
+        "end_stone_brick_stairs",
+        "stone_stairs",
+        "smooth_sandstone_stairs",
+        "smooth_quartz_stairs",
+        "granite_stairs",
+        "andesite_stairs",
+        "red_nether_brick_stairs",
+        "polished_andesite_stairs",
+        "diorite_stairs",
+        "cobbled_deepslate_stairs",
+        "polished_deepslate_stairs",
+        "deepslate_brick_stairs",
+        "deepslate_tile_stairs",
+        "polished_granite_slab",
+        "smooth_red_sandstone_slab",
+        "mossy_stone_brick_slab",
+        "polished_diorite_slab",
+        "mossy_cobblestone_slab",
+        "end_stone_brick_slab",
+        "smooth_sandstone_slab",
+        "smooth_quartz_slab",
+        "granite_slab",
+        "andesite_slab",
+        "red_nether_brick_slab",
+        "polished_andesite_slab",
+        "diorite_slab",
+        "cobbled_deepslate_slab",
+        "polished_deepslate_slab",
+        "deepslate_brick_slab",
+        "deepslate_tile_slab",
+        "redstone",
+        "redstone_block",
+        "repeater",
+        "comparator",
+        "piston",
+        "sticky_piston",
+        "slime_block",
+        "honey_block",
+        "observer",
+        "hopper",
+        "dispenser",
+        "dropper",
+        "lectern",
+        "target",
+        "lever",
+        "lightning_rod",
+        "exposed_lightning_rod",
+        "weathered_lightning_rod",
+        "oxidized_lightning_rod",
+        "waxed_lightning_rod",
+        "waxed_exposed_lightning_rod",
+        "waxed_weathered_lightning_rod",
+        "waxed_oxidized_lightning_rod",
+        "daylight_detector",
+        "sculk_sensor",
+        "calibrated_sculk_sensor",
+        "tripwire_hook",
+        "trapped_chest",
+        "tnt",
+        "redstone_lamp",
+        "note_block",
+        "stone_button",
+        "polished_blackstone_button",
+        "oak_button",
+        "spruce_button",
+        "birch_button",
+        "jungle_button",
+        "acacia_button",
+        "cherry_button",
+        "dark_oak_button",
+        "pale_oak_button",
+        "mangrove_button",
+        "poplar_button",
+        "bamboo_button",
+        "crimson_button",
+        "warped_button",
+        "stone_pressure_plate",
+        "polished_blackstone_pressure_plate",
+        "light_weighted_pressure_plate",
+        "heavy_weighted_pressure_plate",
+        "oak_pressure_plate",
+        "spruce_pressure_plate",
+        "birch_pressure_plate",
+        "jungle_pressure_plate",
+        "acacia_pressure_plate",
+        "cherry_pressure_plate",
+        "dark_oak_pressure_plate",
+        "pale_oak_pressure_plate",
+        "mangrove_pressure_plate",
+        "poplar_pressure_plate",
+        "bamboo_pressure_plate",
+        "crimson_pressure_plate",
+        "warped_pressure_plate",
+        "iron_trapdoor",
+        "oak_trapdoor",
+        "spruce_trapdoor",
+        "birch_trapdoor",
+        "jungle_trapdoor",
+        "acacia_trapdoor",
+        "cherry_trapdoor",
+        "dark_oak_trapdoor",
+        "pale_oak_trapdoor",
+        "mangrove_trapdoor",
+        "poplar_trapdoor",
+        "bamboo_trapdoor",
+        "crimson_trapdoor",
+        "warped_trapdoor",
+        "copper_trapdoor",
+        "exposed_copper_trapdoor",
+        "weathered_copper_trapdoor",
+        "oxidized_copper_trapdoor",
+        "waxed_copper_trapdoor",
+        "waxed_exposed_copper_trapdoor",
+        "waxed_weathered_copper_trapdoor",
+        "waxed_oxidized_copper_trapdoor",
+        "oak_fence_gate",
+        "spruce_fence_gate",
+        "birch_fence_gate",
+        "jungle_fence_gate",
+        "acacia_fence_gate",
+        "cherry_fence_gate",
+        "dark_oak_fence_gate",
+        "pale_oak_fence_gate",
+        "mangrove_fence_gate",
+        "poplar_fence_gate",
+        "bamboo_fence_gate",
+        "crimson_fence_gate",
+        "warped_fence_gate",
+        "powered_rail",
+        "detector_rail",
+        "rail",
+        "activator_rail",
+        "string",
+        "wheat_seeds",
+        "dried_kelp_block",
+        "cocoa_beans",
+        "cake",
+        "white_bed",
+        "orange_bed",
+        "magenta_bed",
+        "light_blue_bed",
+        "yellow_bed",
+        "lime_bed",
+        "pink_bed",
+        "gray_bed",
+        "light_gray_bed",
+        "cyan_bed",
+        "purple_bed",
+        "blue_bed",
+        "brown_bed",
+        "green_bed",
+        "red_bed",
+        "black_bed",
+        "straw_bed",
+        "crafter",
+        "pumpkin_seeds",
+        "melon_seeds",
+        "nether_wart",
+        "brewing_stand",
+        "cauldron",
+        "flower_pot",
+        "carrot",
+        "potato",
+        "torchflower_seeds",
+        "pitcher_pod",
+        "beetroot_seeds",
+        "loom",
+        "composter",
+        "barrel",
+        "smoker",
+        "blast_furnace",
+        "cartography_table",
+        "fletching_table",
+        "grindstone",
+        "smithing_table",
+        "stonecutter",
+        "bell",
+        "lantern",
+        "soul_lantern",
+        "copper_lantern",
+        "exposed_copper_lantern",
+        "weathered_copper_lantern",
+        "oxidized_copper_lantern",
+        "waxed_copper_lantern",
+        "waxed_exposed_copper_lantern",
+        "waxed_weathered_copper_lantern",
+        "waxed_oxidized_copper_lantern",
+        "sweet_berries",
+        "glow_berries",
+        "campfire",
+        "soul_campfire",
+        "shroomlight",
+        "bee_nest",
+        "beehive",
+        "honeycomb_block",
+        "lodestone",
+        "crying_obsidian",
+        "blackstone",
+        "blackstone_slab",
+        "blackstone_stairs",
+        "gilded_blackstone",
+        "polished_blackstone",
+        "polished_blackstone_slab",
+        "polished_blackstone_stairs",
+        "chiseled_polished_blackstone",
+        "polished_blackstone_bricks",
+        "polished_blackstone_brick_slab",
+        "polished_blackstone_brick_stairs",
+        "cracked_polished_blackstone_bricks",
+        "respawn_anchor",
+        "candle",
+        "white_candle",
+        "orange_candle",
+        "magenta_candle",
+        "light_blue_candle",
+        "yellow_candle",
+        "lime_candle",
+        "pink_candle",
+        "gray_candle",
+        "light_gray_candle",
+        "cyan_candle",
+        "purple_candle",
+        "blue_candle",
+        "brown_candle",
+        "green_candle",
+        "red_candle",
+        "black_candle",
+        "small_amethyst_bud",
+        "medium_amethyst_bud",
+        "large_amethyst_bud",
+        "amethyst_cluster",
+        "pointed_dripstone",
+        "sulfur_spike",
+        "ochre_froglight",
+        "verdant_froglight",
+        "pearlescent_froglight",
+        "copper_grate",
+        "exposed_copper_grate",
+        "weathered_copper_grate",
+        "oxidized_copper_grate",
+        "waxed_copper_grate",
+        "waxed_exposed_copper_grate",
+        "waxed_weathered_copper_grate",
+        "waxed_oxidized_copper_grate",
+        "copper_bulb",
+        "exposed_copper_bulb",
+        "weathered_copper_bulb",
+        "oxidized_copper_bulb",
+        "waxed_copper_bulb",
+        "waxed_exposed_copper_bulb",
+        "waxed_weathered_copper_bulb",
+        "waxed_oxidized_copper_bulb",
+        "copper_chest",
+        "exposed_copper_chest",
+        "weathered_copper_chest",
+        "oxidized_copper_chest",
+        "waxed_copper_chest",
+        "waxed_exposed_copper_chest",
+        "waxed_weathered_copper_chest",
+        "waxed_oxidized_copper_chest",
+        "copper_golem_statue",
+        "exposed_copper_golem_statue",
+        "weathered_copper_golem_statue",
+        "oxidized_copper_golem_statue",
+        "waxed_copper_golem_statue",
+        "waxed_exposed_copper_golem_statue",
+        "waxed_weathered_copper_golem_statue",
+        "waxed_oxidized_copper_golem_statue",
+        "trial_spawner",
+        "vault"
+      ]
+    },
+    "DoubleHighBlockItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "small_dripleaf",
+        "sunflower",
+        "lilac",
+        "rose_bush",
+        "peony",
+        "tall_grass",
+        "large_fern",
+        "iron_door",
+        "oak_door",
+        "spruce_door",
+        "birch_door",
+        "jungle_door",
+        "acacia_door",
+        "cherry_door",
+        "dark_oak_door",
+        "pale_oak_door",
+        "mangrove_door",
+        "poplar_door",
+        "bamboo_door",
+        "crimson_door",
+        "warped_door",
+        "copper_door",
+        "exposed_copper_door",
+        "weathered_copper_door",
+        "oxidized_copper_door",
+        "waxed_copper_door",
+        "waxed_exposed_copper_door",
+        "waxed_weathered_copper_door",
+        "waxed_oxidized_copper_door"
+      ]
+    },
+    "StandingAndWallBlockItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "torch",
+        "soul_torch",
+        "copper_torch",
+        "tube_coral_fan",
+        "brain_coral_fan",
+        "bubble_coral_fan",
+        "fire_coral_fan",
+        "horn_coral_fan",
+        "dead_tube_coral_fan",
+        "dead_brain_coral_fan",
+        "dead_bubble_coral_fan",
+        "dead_fire_coral_fan",
+        "dead_horn_coral_fan",
+        "redstone_torch",
+        "oak_sign",
+        "spruce_sign",
+        "birch_sign",
+        "jungle_sign",
+        "acacia_sign",
+        "cherry_sign",
+        "dark_oak_sign",
+        "pale_oak_sign",
+        "mangrove_sign",
+        "poplar_sign",
+        "bamboo_sign",
+        "crimson_sign",
+        "warped_sign",
+        "skeleton_skull",
+        "wither_skeleton_skull",
+        "zombie_head",
+        "creeper_head",
+        "dragon_head",
+        "piglin_head"
+      ]
+    },
+    "PlaceOnWaterBlockItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lily_pad",
+        "frogspawn"
+      ]
+    },
+    "GameMasterBlockItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "command_block",
+        "repeating_command_block",
+        "chain_command_block",
+        "structure_block",
+        "jigsaw",
+        "test_block",
+        "test_instance_block"
+      ]
+    },
+    "ScaffoldingBlockItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "scaffolding"
+      ]
+    },
+    "MinecartItem": {
+      "implemented": true,
+      "todos": [
+        "Place chest, furnace, TNT, hopper, and command block minecarts once"
+      ],
+      "entries": [
+        "minecart",
+        "chest_minecart",
+        "furnace_minecart",
+        "tnt_minecart",
+        "hopper_minecart",
+        "command_block_minecart"
+      ]
+    },
+    "FoodOnAStickItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "carrot_on_a_stick",
+        "warped_fungus_on_a_stick"
+      ]
+    },
+    "BoatItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "oak_boat",
+        "oak_chest_boat",
+        "spruce_boat",
+        "spruce_chest_boat",
+        "birch_boat",
+        "birch_chest_boat",
+        "jungle_boat",
+        "jungle_chest_boat",
+        "acacia_boat",
+        "acacia_chest_boat",
+        "cherry_boat",
+        "cherry_chest_boat",
+        "dark_oak_boat",
+        "dark_oak_chest_boat",
+        "pale_oak_boat",
+        "pale_oak_chest_boat",
+        "mangrove_boat",
+        "mangrove_chest_boat",
+        "poplar_boat",
+        "poplar_chest_boat",
+        "bamboo_raft",
+        "bamboo_chest_raft"
+      ]
+    },
+    "FlintAndSteelItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "flint_and_steel"
+      ]
+    },
+    "BowItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bow"
+      ]
+    },
+    "ArrowItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "arrow"
+      ]
+    },
+    "HangingEntityItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "painting"
+      ]
+    },
+    "HangingSignItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "oak_hanging_sign",
+        "spruce_hanging_sign",
+        "birch_hanging_sign",
+        "jungle_hanging_sign",
+        "acacia_hanging_sign",
+        "cherry_hanging_sign",
+        "dark_oak_hanging_sign",
+        "pale_oak_hanging_sign",
+        "mangrove_hanging_sign",
+        "poplar_hanging_sign",
+        "bamboo_hanging_sign",
+        "crimson_hanging_sign",
+        "warped_hanging_sign"
+      ]
+    },
+    "BucketItem": {
+      "implemented": true,
+      "todos": [
+        "Remove fallback once all waterloggable blocks implement pickup_block.",
+        "Read the per-position WATER_EVAPORATES attribute once Steel has environment attributes."
+      ],
+      "entries": [
+        "bucket",
+        "water_bucket",
+        "lava_bucket"
+      ]
+    },
+    "SolidBucketItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "powder_snow_bucket"
+      ]
+    },
+    "SnowballItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "snowball"
+      ]
+    },
+    "MobBucketItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "pufferfish_bucket",
+        "salmon_bucket",
+        "cod_bucket",
+        "tropical_fish_bucket",
+        "axolotl_bucket",
+        "sulfur_cube_bucket",
+        "tadpole_bucket"
+      ]
+    },
+    "EggItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "egg",
+        "blue_egg",
+        "brown_egg"
+      ]
+    },
+    "CompassItem": {
+      "implemented": true,
+      "todos": [
+        "validate unloaded targets once POI persistence exists."
+      ],
+      "entries": [
+        "compass"
+      ]
+    },
+    "BundleItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bundle",
+        "white_bundle",
+        "orange_bundle",
+        "magenta_bundle",
+        "light_blue_bundle",
+        "yellow_bundle",
+        "lime_bundle",
+        "pink_bundle",
+        "gray_bundle",
+        "light_gray_bundle",
+        "cyan_bundle",
+        "purple_bundle",
+        "blue_bundle",
+        "brown_bundle",
+        "green_bundle",
+        "red_bundle",
+        "black_bundle"
+      ]
+    },
+    "CushionItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "white_cushion",
+        "orange_cushion",
+        "magenta_cushion",
+        "light_blue_cushion",
+        "yellow_cushion",
+        "lime_cushion",
+        "pink_cushion",
+        "gray_cushion",
+        "light_gray_cushion",
+        "cyan_cushion",
+        "purple_cushion",
+        "blue_cushion",
+        "brown_cushion",
+        "green_cushion",
+        "red_cushion",
+        "black_cushion"
+      ]
+    },
+    "FishingRodItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "fishing_rod"
+      ]
+    },
+    "SpyglassItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "spyglass"
+      ]
+    },
+    "InkSacItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "ink_sac"
+      ]
+    },
+    "GlowInkSacItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "glow_ink_sac"
+      ]
+    },
+    "DyeItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "white_dye",
+        "orange_dye",
+        "magenta_dye",
+        "light_blue_dye",
+        "yellow_dye",
+        "lime_dye",
+        "pink_dye",
+        "gray_dye",
+        "light_gray_dye",
+        "cyan_dye",
+        "purple_dye",
+        "blue_dye",
+        "brown_dye",
+        "green_dye",
+        "red_dye",
+        "black_dye"
+      ]
+    },
+    "BoneMealItem": {
+      "implemented": true,
+      "todos": [
+        "implement coral and underwater bonemeal tag selection."
+      ],
+      "entries": [
+        "bone_meal"
+      ]
+    },
+    "MapItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "filled_map",
+        "ocean_monument_map",
+        "woodland_mansion_map",
+        "buried_trial_chambers_map",
+        "jungle_pyramid_map",
+        "swamp_hut_map",
+        "desert_village_map",
+        "plains_village_map",
+        "savanna_village_map",
+        "snowy_village_map",
+        "taiga_village_map",
+        "buried_treasure_map",
+        "buried_ancient_city_map",
+        "buried_mineshaft_map",
+        "desert_pyramid_map",
+        "abandoned_camp_map",
+        "warm_ocean_ruins_map"
+      ]
+    },
+    "ShearsItem": {
+      "implemented": true,
+      "todos": [
+        "Trigger ITEM_USED_ON_BLOCK once advancement criteria dispatch is implemented."
+      ],
+      "entries": [
+        "shears"
+      ]
+    },
+    "EnderpearlItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "ender_pearl"
+      ]
+    },
+    "BottleItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "glass_bottle"
+      ]
+    },
+    "PotionItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "potion"
+      ]
+    },
+    "EnderEyeItem": {
+      "implemented": true,
+      "todos": [
+        "implement advancment"
+      ],
+      "entries": [
+        "ender_eye"
+      ]
+    },
+    "SpawnEggItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chicken_spawn_egg",
+        "cow_spawn_egg",
+        "pig_spawn_egg",
+        "sheep_spawn_egg",
+        "camel_spawn_egg",
+        "donkey_spawn_egg",
+        "horse_spawn_egg",
+        "mule_spawn_egg",
+        "cat_spawn_egg",
+        "parrot_spawn_egg",
+        "wolf_spawn_egg",
+        "armadillo_spawn_egg",
+        "bat_spawn_egg",
+        "bee_spawn_egg",
+        "fox_spawn_egg",
+        "goat_spawn_egg",
+        "llama_spawn_egg",
+        "ocelot_spawn_egg",
+        "panda_spawn_egg",
+        "polar_bear_spawn_egg",
+        "rabbit_spawn_egg",
+        "axolotl_spawn_egg",
+        "cod_spawn_egg",
+        "dolphin_spawn_egg",
+        "frog_spawn_egg",
+        "glow_squid_spawn_egg",
+        "nautilus_spawn_egg",
+        "pufferfish_spawn_egg",
+        "salmon_spawn_egg",
+        "squid_spawn_egg",
+        "tadpole_spawn_egg",
+        "tropical_fish_spawn_egg",
+        "turtle_spawn_egg",
+        "allay_spawn_egg",
+        "mooshroom_spawn_egg",
+        "sniffer_spawn_egg",
+        "sulfur_cube_spawn_egg",
+        "copper_golem_spawn_egg",
+        "iron_golem_spawn_egg",
+        "snow_golem_spawn_egg",
+        "trader_llama_spawn_egg",
+        "villager_spawn_egg",
+        "wandering_trader_spawn_egg",
+        "bogged_spawn_egg",
+        "camel_husk_spawn_egg",
+        "drowned_spawn_egg",
+        "husk_spawn_egg",
+        "parched_spawn_egg",
+        "skeleton_spawn_egg",
+        "skeleton_horse_spawn_egg",
+        "stray_spawn_egg",
+        "wither_spawn_egg",
+        "wither_skeleton_spawn_egg",
+        "zombie_spawn_egg",
+        "zombie_horse_spawn_egg",
+        "zombie_nautilus_spawn_egg",
+        "zombie_villager_spawn_egg",
+        "cave_spider_spawn_egg",
+        "spider_spawn_egg",
+        "breeze_spawn_egg",
+        "creaking_spawn_egg",
+        "creeper_spawn_egg",
+        "elder_guardian_spawn_egg",
+        "guardian_spawn_egg",
+        "phantom_spawn_egg",
+        "silverfish_spawn_egg",
+        "slime_spawn_egg",
+        "warden_spawn_egg",
+        "witch_spawn_egg",
+        "evoker_spawn_egg",
+        "pillager_spawn_egg",
+        "ravager_spawn_egg",
+        "vindicator_spawn_egg",
+        "vex_spawn_egg",
+        "blaze_spawn_egg",
+        "ghast_spawn_egg",
+        "happy_ghast_spawn_egg",
+        "hoglin_spawn_egg",
+        "magma_cube_spawn_egg",
+        "piglin_spawn_egg",
+        "piglin_brute_spawn_egg",
+        "strider_spawn_egg",
+        "zoglin_spawn_egg",
+        "zombified_piglin_spawn_egg",
+        "ender_dragon_spawn_egg",
+        "enderman_spawn_egg",
+        "endermite_spawn_egg",
+        "shulker_spawn_egg"
+      ]
+    },
+    "ExperienceBottleItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "experience_bottle"
+      ]
+    },
+    "FireChargeItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "fire_charge"
+      ]
+    },
+    "WindChargeItem": {
+      "implemented": true,
+      "todos": [
+        "Implement the `ProjectileItem` dispenser dispatch."
+      ],
+      "entries": [
+        "wind_charge"
+      ]
+    },
+    "WritableBookItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "writable_book"
+      ]
+    },
+    "WrittenBookItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "written_book"
+      ]
+    },
+    "MaceItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "mace"
+      ]
+    },
+    "ItemFrameItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "item_frame",
+        "glow_item_frame"
+      ]
+    },
+    "EmptyMapItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "map"
+      ]
+    },
+    "PlayerHeadItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "player_head"
+      ]
+    },
+    "FireworkRocketItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "firework_rocket"
+      ]
+    },
+    "ArmorStandItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "armor_stand"
+      ]
+    },
+    "LeadItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lead"
+      ]
+    },
+    "NameTagItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "name_tag"
+      ]
+    },
+    "BannerItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "white_banner",
+        "orange_banner",
+        "magenta_banner",
+        "light_blue_banner",
+        "yellow_banner",
+        "lime_banner",
+        "pink_banner",
+        "gray_banner",
+        "light_gray_banner",
+        "cyan_banner",
+        "purple_banner",
+        "blue_banner",
+        "brown_banner",
+        "green_banner",
+        "red_banner",
+        "black_banner"
+      ]
+    },
+    "EndCrystalItem": {
+      "implemented": true,
+      "todos": [
+        "Call `EnderDragonFight.tryRespawn` once the dragon fight exists."
+      ],
+      "entries": [
+        "end_crystal"
+      ]
+    },
+    "SplashPotionItem": {
+      "implemented": true,
+      "todos": [
+        "Implement the `ProjectileItem` dispenser dispatch.",
+        "Implement the `ProjectileItem` dispenser dispatch."
+      ],
+      "entries": [
+        "splash_potion"
+      ]
+    },
+    "SpectralArrowItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "spectral_arrow"
+      ]
+    },
+    "TippedArrowItem": {
+      "implemented": true,
+      "todos": [
+        "Implement inherited ArrowItem projectile and dispenser behavior once"
+      ],
+      "entries": [
+        "tipped_arrow"
+      ]
+    },
+    "LingeringPotionItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lingering_potion"
+      ]
+    },
+    "ShieldItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "shield"
+      ]
+    },
+    "KnowledgeBookItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "knowledge_book"
+      ]
+    },
+    "DebugStickItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "debug_stick"
+      ]
+    },
+    "DiscFragmentItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "disc_fragment_5"
+      ]
+    },
+    "TridentItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "trident"
+      ]
+    },
+    "CrossbowItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "crossbow"
+      ]
+    },
+    "InstrumentItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "goat_horn"
+      ]
+    },
+    "HoneycombItem": {
+      "implemented": true,
+      "todos": [
+        "trigger CriteriaTriggers.ITEM_USED_ON_BLOCK advancement"
+      ],
+      "entries": [
+        "honeycomb"
+      ]
+    },
+    "BrushItem": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "brush"
+      ]
+    },
+    "SmithingTemplateItem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "netherite_upgrade_smithing_template",
+        "sentry_armor_trim_smithing_template",
+        "dune_armor_trim_smithing_template",
+        "coast_armor_trim_smithing_template",
+        "wild_armor_trim_smithing_template",
+        "ward_armor_trim_smithing_template",
+        "eye_armor_trim_smithing_template",
+        "vex_armor_trim_smithing_template",
+        "tide_armor_trim_smithing_template",
+        "snout_armor_trim_smithing_template",
+        "rib_armor_trim_smithing_template",
+        "spire_armor_trim_smithing_template",
+        "wayfinder_armor_trim_smithing_template",
+        "shaper_armor_trim_smithing_template",
+        "silence_armor_trim_smithing_template",
+        "raiser_armor_trim_smithing_template",
+        "host_armor_trim_smithing_template",
+        "flow_armor_trim_smithing_template",
+        "bolt_armor_trim_smithing_template"
+      ]
+    }
+  },
+  "entities": {
+    "Boat": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "acacia_boat",
+        "birch_boat",
+        "cherry_boat",
+        "dark_oak_boat",
+        "jungle_boat",
+        "mangrove_boat",
+        "oak_boat",
+        "pale_oak_boat",
+        "poplar_boat",
+        "spruce_boat"
+      ]
+    },
+    "ChestBoat": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "acacia_chest_boat",
+        "birch_chest_boat",
+        "cherry_chest_boat",
+        "dark_oak_chest_boat",
+        "jungle_chest_boat",
+        "mangrove_chest_boat",
+        "oak_chest_boat",
+        "pale_oak_chest_boat",
+        "poplar_chest_boat",
+        "spruce_chest_boat"
+      ]
+    },
+    "Allay": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "allay"
+      ]
+    },
+    "AreaEffectCloud": {
+      "implemented": true,
+      "todos": [
+        "Persist `custom_particle` once particle options have an NBT codec. Vanilla"
+      ],
+      "entries": [
+        "area_effect_cloud"
+      ]
+    },
+    "Armadillo": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "armadillo"
+      ]
+    },
+    "ArmorStand": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "armor_stand"
+      ]
+    },
+    "Arrow": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "arrow"
+      ]
+    },
+    "Axolotl": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "axolotl"
+      ]
+    },
+    "ChestRaft": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bamboo_chest_raft"
+      ]
+    },
+    "Raft": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bamboo_raft"
+      ]
+    },
+    "Bat": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "bat"
+      ]
+    },
+    "Bee": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bee"
+      ]
+    },
+    "Blaze": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "blaze"
+      ]
+    },
+    "BlockDisplay": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "block_display"
+      ]
+    },
+    "Bogged": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "bogged"
+      ]
+    },
+    "Breeze": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "breeze"
+      ]
+    },
+    "BreezeWindCharge": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "breeze_wind_charge"
+      ]
+    },
+    "Camel": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "camel"
+      ]
+    },
+    "CamelHusk": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "camel_husk"
+      ]
+    },
+    "Cat": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "cat"
+      ]
+    },
+    "CaveSpider": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "cave_spider"
+      ]
+    },
+    "MinecartChest": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chest_minecart"
+      ]
+    },
+    "Chicken": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "chicken"
+      ]
+    },
+    "Cod": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "cod"
+      ]
+    },
+    "CopperGolem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "copper_golem"
+      ]
+    },
+    "MinecartCommandBlock": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "command_block_minecart"
+      ]
+    },
+    "Cow": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "cow"
+      ]
+    },
+    "Creaking": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "creaking"
+      ]
+    },
+    "Creeper": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "creeper"
+      ]
+    },
+    "Cushion": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "cushion"
+      ]
+    },
+    "Dolphin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "dolphin"
+      ]
+    },
+    "Donkey": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "donkey"
+      ]
+    },
+    "DragonFireball": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "dragon_fireball"
+      ]
+    },
+    "Drowned": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "drowned"
+      ]
+    },
+    "ThrownEgg": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "egg"
+      ]
+    },
+    "ElderGuardian": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "elder_guardian"
+      ]
+    },
+    "Enderman": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "enderman"
+      ]
+    },
+    "Endermite": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "endermite"
+      ]
+    },
+    "EnderDragon": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "ender_dragon"
+      ]
+    },
+    "ThrownEnderpearl": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "ender_pearl"
+      ]
+    },
+    "EndCrystal": {
+      "implemented": true,
+      "todos": [
+        "Implement portal handling and fire refresh.",
+        "Notify the dragon fight (`EndCrystal.onDestroyedBy`) here and from `kill`"
+      ],
+      "entries": [
+        "end_crystal"
+      ]
+    },
+    "Evoker": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "evoker"
+      ]
+    },
+    "EvokerFangs": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "evoker_fangs"
+      ]
+    },
+    "ThrownExperienceBottle": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "experience_bottle"
+      ]
+    },
+    "ExperienceOrb": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "experience_orb"
+      ]
+    },
+    "EyeOfEnder": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "eye_of_ender"
+      ]
+    },
+    "FallingBlockEntity": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "falling_block"
+      ]
+    },
+    "LargeFireball": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "fireball"
+      ]
+    },
+    "FireworkRocketEntity": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "firework_rocket"
+      ]
+    },
+    "Fox": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "fox"
+      ]
+    },
+    "Frog": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "frog"
+      ]
+    },
+    "MinecartFurnace": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "furnace_minecart"
+      ]
+    },
+    "Ghast": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "ghast"
+      ]
+    },
+    "HappyGhast": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "happy_ghast"
+      ]
+    },
+    "Giant": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "giant"
+      ]
+    },
+    "GlowItemFrame": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "glow_item_frame"
+      ]
+    },
+    "GlowSquid": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "glow_squid"
+      ]
+    },
+    "Goat": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "goat"
+      ]
+    },
+    "Guardian": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "guardian"
+      ]
+    },
+    "Hoglin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "hoglin"
+      ]
+    },
+    "MinecartHopper": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "hopper_minecart"
+      ]
+    },
+    "Horse": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "horse"
+      ]
+    },
+    "Husk": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "husk"
+      ]
+    },
+    "Illusioner": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "illusioner"
+      ]
+    },
+    "Interaction": {
+      "implemented": true,
+      "todos": [
+        "Trigger PLAYER_HURT_ENTITY advancement criterion trigger"
+      ],
+      "entries": [
+        "interaction"
+      ]
+    },
+    "IronGolem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "iron_golem"
+      ]
+    },
+    "ItemEntity": {
+      "implemented": true,
+      "todos": [
+        "Check isInvulnerableToBase once the shared non-living entity hook is ported.",
+        "Call item.onDestroyed() when implemented"
+      ],
+      "entries": [
+        "item"
+      ]
+    },
+    "ItemDisplay": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "item_display"
+      ]
+    },
+    "ItemFrame": {
+      "implemented": true,
+      "todos": [
+        "Add interaction, drops, map tracking, and support checks."
+      ],
+      "entries": [
+        "item_frame"
+      ]
+    },
+    "LeashFenceKnotEntity": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "leash_knot"
+      ]
+    },
+    "LightningBolt": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "lightning_bolt"
+      ]
+    },
+    "Llama": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "llama"
+      ]
+    },
+    "LlamaSpit": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "llama_spit"
+      ]
+    },
+    "MagmaCube": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "magma_cube"
+      ]
+    },
+    "Mannequin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "mannequin"
+      ]
+    },
+    "Marker": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "marker"
+      ]
+    },
+    "Minecart": {
+      "implemented": true,
+      "todos": [
+        "Implement getPickResult."
+      ],
+      "entries": [
+        "minecart"
+      ]
+    },
+    "MushroomCow": {
+      "implemented": true,
+      "todos": [
+        "Route server-side LightningBolt hits here once that shared entity and dispatch exist.",
+        "Replace these local transfers with the shared conversion state transfer API."
+      ],
+      "entries": [
+        "mooshroom"
+      ]
+    },
+    "Mule": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "mule"
+      ]
+    },
+    "Nautilus": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "nautilus"
+      ]
+    },
+    "Ocelot": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "ocelot"
+      ]
+    },
+    "OminousItemSpawner": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "ominous_item_spawner"
+      ]
+    },
+    "Painting": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "painting"
+      ]
+    },
+    "Panda": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "panda"
+      ]
+    },
+    "Parched": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "parched"
+      ]
+    },
+    "Parrot": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "parrot"
+      ]
+    },
+    "Phantom": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "phantom"
+      ]
+    },
+    "Pig": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "pig"
+      ]
+    },
+    "Piglin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "piglin"
+      ]
+    },
+    "PiglinBrute": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "piglin_brute"
+      ]
+    },
+    "Pillager": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "pillager"
+      ]
+    },
+    "PolarBear": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "polar_bear"
+      ]
+    },
+    "ThrownSplashPotion": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "splash_potion"
+      ]
+    },
+    "ThrownLingeringPotion": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "lingering_potion"
+      ]
+    },
+    "Pufferfish": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "pufferfish"
+      ]
+    },
+    "Rabbit": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "rabbit"
+      ]
+    },
+    "Ravager": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "ravager"
+      ]
+    },
+    "Salmon": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "salmon"
+      ]
+    },
+    "Sheep": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "sheep"
+      ]
+    },
+    "Shulker": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "shulker"
+      ]
+    },
+    "ShulkerBullet": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "shulker_bullet"
+      ]
+    },
+    "Silverfish": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "silverfish"
+      ]
+    },
+    "Skeleton": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "skeleton"
+      ]
+    },
+    "SkeletonHorse": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "skeleton_horse"
+      ]
+    },
+    "Slime": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "slime"
+      ]
+    },
+    "SmallFireball": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "small_fireball"
+      ]
+    },
+    "Sniffer": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sniffer"
+      ]
+    },
+    "Snowball": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "snowball"
+      ]
+    },
+    "SnowGolem": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "snow_golem"
+      ]
+    },
+    "MinecartSpawner": {
+      "implemented": true,
+      "todos": [
+        "Implement getPickResult."
+      ],
+      "entries": [
+        "spawner_minecart"
+      ]
+    },
+    "SpectralArrow": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "spectral_arrow"
+      ]
+    },
+    "Spider": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "spider"
+      ]
+    },
+    "Squid": {
+      "implemented": true,
+      "todos": [
+        "(ageable-water-creature): vanilla `Squid extends AgeableWaterCreature`.",
+        "depending on how `LivingEntity.air_travel_vertical_friction` implements `FlyingAnimal`'s"
+      ],
+      "entries": [
+        "squid"
+      ]
+    },
+    "Stray": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "stray"
+      ]
+    },
+    "Strider": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "strider"
+      ]
+    },
+    "SulfurCube": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "sulfur_cube"
+      ]
+    },
+    "Tadpole": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "tadpole"
+      ]
+    },
+    "TextDisplay": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "text_display"
+      ]
+    },
+    "PrimedTnt": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "tnt"
+      ]
+    },
+    "MinecartTNT": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "tnt_minecart"
+      ]
+    },
+    "TraderLlama": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "trader_llama"
+      ]
+    },
+    "ThrownTrident": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "trident"
+      ]
+    },
+    "TropicalFish": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "tropical_fish"
+      ]
+    },
+    "Turtle": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "turtle"
+      ]
+    },
+    "Vex": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "vex"
+      ]
+    },
+    "Villager": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "villager"
+      ]
+    },
+    "Vindicator": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "vindicator"
+      ]
+    },
+    "WanderingTrader": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "wandering_trader"
+      ]
+    },
+    "Warden": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "warden"
+      ]
+    },
+    "WindCharge": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "wind_charge"
+      ]
+    },
+    "Witch": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "witch"
+      ]
+    },
+    "WitherBoss": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "wither"
+      ]
+    },
+    "WitherSkeleton": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "wither_skeleton"
+      ]
+    },
+    "WitherSkull": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "wither_skull"
+      ]
+    },
+    "Wolf": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "wolf"
+      ]
+    },
+    "Zoglin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zoglin"
+      ]
+    },
+    "Zombie": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zombie"
+      ]
+    },
+    "ZombieHorse": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zombie_horse"
+      ]
+    },
+    "ZombieNautilus": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zombie_nautilus"
+      ]
+    },
+    "ZombieVillager": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zombie_villager"
+      ]
+    },
+    "ZombifiedPiglin": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "zombified_piglin"
+      ]
+    },
+    "Player": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "player"
+      ]
+    },
+    "FishingHook": {
+      "implemented": true,
+      "todos": [
+        "`lure_speed` and `luck` are taken from the existing rod, but auto generation fails when doing this, refer to: https://mcsrc.dev/2/26.2/net/minecraft/world/entity/projectile/FishingHook#L75",
+        "criteria triggers (advancements)",
+        "criteria triggers (advancements)",
+        "check if passing a lock is better here",
+        "check if passing a lock is better here"
+      ],
+      "entries": [
+        "fishing_bobber"
+      ]
+    }
+  },
+  "commands": {
+    "/advancement": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/advancement"
+      ]
+    },
+    "/attribute": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/attribute"
+      ]
+    },
+    "/execute": {
+      "implemented": true,
+      "todos": [
+        "Add `locate biome` once Steel has an asynchronous closest-biome search.",
+        "Add `locate poi` once Steel has a point-of-interest manager.",
+        "Enforce the new game mode on online players when `force-gamemode=true` and return the",
+        "Add pagination for domains and worlds instead of truncating to the grid capacity.",
+        "Add items after every vanilla command-slot provider and container inventory is",
+        "Add predicate and function after their runtime registries are ported.",
+        "Restore Steel stopwatch conditions with the stopwatch command system.",
+        "Add bossbar after Steel has a persistent custom-bossbar manager.",
+        "Add entity after live entity NBT can reload every command-visible field.",
+        "Add the vanilla compound-NBT branch once Steel has an SNBT compound"
+      ],
+      "entries": [
+        "/execute"
+      ]
+    },
+    "/bossbar": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/bossbar"
+      ]
+    },
+    "/clear": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/clear"
+      ]
+    },
+    "/clone": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/clone"
+      ]
+    },
+    "/damage": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/damage"
+      ]
+    },
+    "/data": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/data"
+      ]
+    },
+    "/datapack": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/datapack"
+      ]
+    },
+    "/debug": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/debug"
+      ]
+    },
+    "/defaultgamemode": {
+      "implemented": true,
+      "todos": [
+        "Enforce the new game mode on online players when `force-gamemode=true` and return the"
+      ],
+      "entries": [
+        "/defaultgamemode"
+      ]
+    },
+    "/dialog": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/dialog"
+      ]
+    },
+    "/difficulty": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/difficulty"
+      ]
+    },
+    "/effect": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/effect"
+      ]
+    },
+    "/me": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/me"
+      ]
+    },
+    "/enchant": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/enchant"
+      ]
+    },
+    "/experience": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/experience",
+        "/xp"
+      ]
+    },
+    "/fill": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/fill"
+      ]
+    },
+    "/fillbiome": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/fillbiome"
+      ]
+    },
+    "/forceload": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/forceload"
+      ]
+    },
+    "/function": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/function"
+      ]
+    },
+    "/gamemode": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/gamemode"
+      ]
+    },
+    "/gamerule": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/gamerule"
+      ]
+    },
+    "/give": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/give"
+      ]
+    },
+    "/help": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/help"
+      ]
+    },
+    "/item": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/item"
+      ]
+    },
+    "/kick": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/kick"
+      ]
+    },
+    "/kill": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/kill"
+      ]
+    },
+    "/list": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/list"
+      ]
+    },
+    "/locate": {
+      "implemented": true,
+      "todos": [
+        "Add `locate biome` once Steel has an asynchronous closest-biome search.",
+        "Add `locate poi` once Steel has a point-of-interest manager."
+      ],
+      "entries": [
+        "/locate"
+      ]
+    },
+    "/loot": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/loot"
+      ]
+    },
+    "/msg": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/msg",
+        "/tell",
+        "/w"
+      ]
+    },
+    "/swing": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/swing"
+      ]
+    },
+    "/particle": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/particle"
+      ]
+    },
+    "/place": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/place"
+      ]
+    },
+    "/playsound": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/playsound"
+      ]
+    },
+    "/random": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/random"
+      ]
+    },
+    "/reload": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/reload"
+      ]
+    },
+    "/recipe": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/recipe"
+      ]
+    },
+    "/fetchprofile": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/fetchprofile"
+      ]
+    },
+    "/return": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/return"
+      ]
+    },
+    "/ride": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/ride"
+      ]
+    },
+    "/rotate": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/rotate"
+      ]
+    },
+    "/say": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/say"
+      ]
+    },
+    "/schedule": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/schedule"
+      ]
+    },
+    "/scoreboard": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/scoreboard"
+      ]
+    },
+    "/seed": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/seed"
+      ]
+    },
+    "/version": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/version"
+      ]
+    },
+    "/setblock": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/setblock"
+      ]
+    },
+    "/spawnpoint": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/spawnpoint"
+      ]
+    },
+    "/setworldspawn": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/setworldspawn"
+      ]
+    },
+    "/spectate": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/spectate"
+      ]
+    },
+    "/spreadplayers": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/spreadplayers"
+      ]
+    },
+    "/stopsound": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/stopsound"
+      ]
+    },
+    "/stopwatch": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/stopwatch"
+      ]
+    },
+    "/summon": {
+      "implemented": true,
+      "todos": [
+        "Add the vanilla compound-NBT branch once Steel has an SNBT compound"
+      ],
+      "entries": [
+        "/summon"
+      ]
+    },
+    "/tag": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/tag"
+      ]
+    },
+    "/team": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/team"
+      ]
+    },
+    "/teammsg": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/teammsg",
+        "/tm"
+      ]
+    },
+    "/teleport": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/teleport",
+        "/tp"
+      ]
+    },
+    "/tellraw": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/tellraw"
+      ]
+    },
+    "/test": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/test"
+      ]
+    },
+    "/tick": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/tick"
+      ]
+    },
+    "/time": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/time"
+      ]
+    },
+    "/title": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/title"
+      ]
+    },
+    "/trigger": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/trigger"
+      ]
+    },
+    "/waypoint": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/waypoint"
+      ]
+    },
+    "/weather": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/weather"
+      ]
+    },
+    "/worldborder": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/worldborder"
+      ]
+    },
+    "/debugconfig": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/debugconfig"
+      ]
+    },
+    "/ban-ip": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/ban-ip"
+      ]
+    },
+    "/banlist": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/banlist"
+      ]
+    },
+    "/ban": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/ban"
+      ]
+    },
+    "/deop": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/deop"
+      ]
+    },
+    "/op": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/op"
+      ]
+    },
+    "/pardon": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/pardon"
+      ]
+    },
+    "/pardon-ip": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/pardon-ip"
+      ]
+    },
+    "/perf": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/perf"
+      ]
+    },
+    "/save-all": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/save-all"
+      ]
+    },
+    "/save-off": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/save-off"
+      ]
+    },
+    "/save-on": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/save-on"
+      ]
+    },
+    "/setidletimeout": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/setidletimeout"
+      ]
+    },
+    "/stop": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/stop"
+      ]
+    },
+    "/transfer": {
+      "implemented": true,
+      "todos": [],
+      "entries": [
+        "/transfer"
+      ]
+    },
+    "/whitelist": {
+      "implemented": false,
+      "todos": [],
+      "entries": [
+        "/whitelist"
+      ]
+    }
+  }
+}

@@ -1,0 +1,798 @@
+  .parity-comparison {
+    margin-block: 2rem;
+  }
+
+  .parity-comparison__frame {
+    --comparison-position: 50%;
+
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 1px solid rgb(13 148 136 / 0.22);
+    border-radius: 1.25rem;
+    background: rgb(7 28 37);
+    box-shadow: 0 18px 45px rgb(4 47 46 / 0.13);
+    user-select: none;
+  }
+
+  .parity-comparison__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .parity-comparison__steel {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);
+  }
+
+  .parity-comparison__label {
+    position: absolute;
+    z-index: 2;
+    top: 1rem;
+    border: 1px solid rgb(255 255 255 / 0.22);
+    border-radius: 999px;
+    padding: 0.35rem 0.75rem;
+    background: rgb(4 47 46 / 0.72);
+    box-shadow: 0 4px 14px rgb(0 0 0 / 0.18);
+    color: white;
+    font-family: "Minecraft", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1;
+    backdrop-filter: blur(8px);
+  }
+
+  .parity-comparison__label--steel {
+    left: 1rem;
+  }
+
+  .parity-comparison__label--vanilla {
+    right: 1rem;
+  }
+
+  .parity-comparison__range {
+    position: absolute;
+    z-index: 4;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    cursor: ew-resize;
+    opacity: 0;
+  }
+
+  .parity-comparison__divider {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    bottom: 0;
+    left: var(--comparison-position);
+    width: 2px;
+    transform: translateX(-1px);
+    background: rgb(255 255 255 / 0.9);
+    box-shadow: 0 0 0 1px rgb(4 47 46 / 0.28);
+    pointer-events: none;
+  }
+
+  .parity-comparison__handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    width: 2.8rem;
+    height: 2.8rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    transform: translate(-50%, -50%);
+    border: 2px solid white;
+    border-radius: 999px;
+    background: rgb(5 150 105);
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.3);
+    color: white;
+    font-family: sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .parity-comparison__range:focus-visible + .parity-comparison__divider
+    .parity-comparison__handle {
+    outline: 3px solid rgb(52 211 153);
+    outline-offset: 3px;
+  }
+
+  .parity-comparison__caption {
+    margin-top: 0.85rem;
+    text-align: center;
+    font-size: 0.95rem;
+    font-style: italic;
+    line-height: 1.65;
+    color: rgb(15 118 110);
+  }
+
+  .parity-comparison__caption strong {
+    color: rgb(17 94 89);
+  }
+
+  .dark .parity-comparison__caption {
+    color: rgb(255 255 255 / 0.55);
+  }
+
+  .dark .parity-comparison__caption strong {
+    color: rgb(255 255 255 / 0.78);
+  }
+
+  @media (max-width: 640px) {
+    .parity-comparison__label {
+      top: 0.65rem;
+      padding: 0.3rem 0.6rem;
+      font-size: 0.7rem;
+    }
+
+    .parity-comparison__label--steel {
+      left: 0.65rem;
+    }
+
+    .parity-comparison__label--vanilla {
+      right: 0.65rem;
+    }
+
+    .parity-comparison__handle {
+      width: 2.35rem;
+      height: 2.35rem;
+      font-size: 1.1rem;
+    }
+  }
+
+  .tick-architecture {
+    --tick-heading: rgb(4 47 46);
+    --tick-text: rgb(17 94 89);
+    --tick-muted: rgb(15 118 110 / 0.72);
+    --tick-faint: rgb(15 118 110 / 0.56);
+    --tick-border: rgb(13 148 136 / 0.2);
+    --tick-grid: rgb(13 148 136 / 0.08);
+    --tick-surface: rgb(255 255 255 / 0.3);
+    --tick-surface-strong: rgb(255 255 255 / 0.48);
+
+    position: relative;
+    isolation: isolate;
+    margin-block: 2.75rem;
+    border-block: 1px solid var(--tick-border);
+    padding-block: 1.5rem 1.25rem;
+    color: var(--tick-text);
+  }
+
+  .dark .tick-architecture {
+    --tick-heading: rgb(255 255 255 / 0.94);
+    --tick-text: rgb(204 251 241 / 0.82);
+    --tick-muted: rgb(204 251 241 / 0.56);
+    --tick-faint: rgb(204 251 241 / 0.42);
+    --tick-border: rgb(94 234 212 / 0.16);
+    --tick-grid: rgb(255 255 255 / 0.035);
+    --tick-surface: rgb(1 28 32 / 0.2);
+    --tick-surface-strong: rgb(255 255 255 / 0.04);
+  }
+
+  .tick-architecture__glow {
+    display: none;
+  }
+
+  .tick-architecture__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .tick-architecture__kicker {
+    margin: 0 0 0.3rem;
+    color: rgb(45 212 191);
+    font-family: "Minecraft", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .tick-architecture h3 {
+    margin: 0;
+    color: var(--tick-heading);
+    font-family: "Minecraft", sans-serif;
+    font-size: clamp(1.2rem, 3vw, 1.65rem);
+    line-height: 1.2;
+  }
+
+  .tick-architecture__play {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 0.38rem;
+    min-height: 2rem;
+    border: 1px solid var(--tick-border);
+    border-radius: 0;
+    padding: 0.4rem 0.7rem;
+    background: var(--tick-surface-strong);
+    color: var(--tick-text);
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .tick-architecture__play:hover {
+    border-color: rgb(94 234 212 / 0.4);
+    background: rgb(45 212 191 / 0.1);
+  }
+
+  .tick-architecture__play:focus-visible,
+  .tick-architecture__scenario-picker button:focus-visible {
+    outline: 2px solid rgb(94 234 212);
+    outline-offset: 2px;
+  }
+
+  .tick-architecture__play svg {
+    width: 0.8rem;
+    height: 0.8rem;
+    fill: currentcolor;
+  }
+
+  .tick-architecture__play-icon,
+  .tick-architecture__play[data-paused="true"] .tick-architecture__pause-icon {
+    display: none;
+  }
+
+  .tick-architecture__play[data-paused="true"] .tick-architecture__play-icon {
+    display: block;
+  }
+
+  .tick-architecture__scenario-picker {
+    display: inline-flex;
+    gap: 0.25rem;
+    margin-top: 1rem;
+    border: 1px solid var(--tick-border);
+    border-radius: 0;
+    padding: 0.25rem;
+    background: var(--tick-surface);
+  }
+
+  .tick-architecture__scenario-picker button {
+    border: 0;
+    border-radius: 0;
+    padding: 0.48rem 0.72rem;
+    background: transparent;
+    color: var(--tick-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.1;
+    cursor: pointer;
+  }
+
+  .tick-architecture__scenario-picker button:hover {
+    color: var(--tick-heading);
+  }
+
+  .tick-architecture__scenario-picker button[aria-pressed="true"] {
+    background: rgb(13 148 136 / 0.16);
+    box-shadow: inset 0 0 0 1px rgb(94 234 212 / 0.14);
+    color: var(--tick-heading);
+  }
+
+  .tick-architecture__scenario[hidden] {
+    display: none;
+  }
+
+  .tick-architecture__axis {
+    position: relative;
+    height: 1.4rem;
+    margin: 1rem 0 0.15rem 8.3rem;
+    color: var(--tick-muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.62rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tick-architecture__axis span {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+  }
+
+  .tick-architecture__axis span:first-child {
+    left: 0;
+    transform: none;
+  }
+
+  .tick-architecture__axis span:nth-child(2) {
+    left: 41.67%;
+  }
+
+  .tick-architecture__axis span:last-child {
+    left: 83.33%;
+  }
+
+  .tick-architecture__lanes {
+    position: relative;
+    display: grid;
+    gap: 0.65rem;
+  }
+
+  .tick-architecture__boundaries {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 8.3rem;
+    pointer-events: none;
+  }
+
+  .tick-architecture__boundaries i {
+    position: absolute;
+    top: -0.3rem;
+    bottom: -0.3rem;
+    width: 1px;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      var(--tick-border) 10%,
+      var(--tick-border) 90%,
+      transparent
+    );
+  }
+
+  .tick-architecture__boundaries i:first-child {
+    left: 0;
+  }
+
+  .tick-architecture__boundaries i:nth-child(2) {
+    left: 41.67%;
+  }
+
+  .tick-architecture__boundaries i:nth-child(3) {
+    left: 83.33%;
+  }
+
+  .tick-architecture__playhead {
+    position: absolute;
+    top: -0.45rem;
+    bottom: -0.45rem;
+    left: var(--playhead-position, 0%);
+    width: 1px;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(153 246 228) 12%,
+      rgb(153 246 228) 88%,
+      transparent
+    );
+  }
+
+  .tick-architecture__playhead::before {
+    position: absolute;
+    top: -0.1rem;
+    left: 50%;
+    width: 0.38rem;
+    height: 0.38rem;
+    transform: translate(-50%, -50%);
+    border-radius: 0;
+    background: rgb(153 246 228);
+    content: "";
+  }
+
+  .tick-architecture__lane {
+    display: grid;
+    grid-template-columns: 7.6rem minmax(0, 1fr);
+    gap: 0.7rem;
+    align-items: center;
+  }
+
+  .tick-architecture__lane-label {
+    min-width: 0;
+    line-height: 1.15;
+  }
+
+  .tick-architecture__lane-label > strong,
+  .tick-architecture__lane-phases {
+    display: block;
+  }
+
+  .tick-architecture__lane-label > strong {
+    color: var(--tick-heading);
+    font-size: 0.76rem;
+  }
+
+  .tick-architecture__lane-phases {
+    margin-top: 0.18rem;
+    font-size: 0.62rem;
+    line-height: 1.3;
+  }
+
+  .tick-architecture__lane-phase {
+    color: rgb(var(--phase-light));
+  }
+
+  .dark .tick-architecture__lane-phase {
+    color: rgb(var(--phase-dark));
+  }
+
+  .tick-architecture__lane-phase:not(:last-child)::after {
+    color: var(--tick-faint);
+    content: " · ";
+  }
+
+  .tick-architecture__lane-phase--packets {
+    --phase-light: 3 105 161;
+    --phase-dark: 56 189 248;
+  }
+
+  .tick-architecture__lane-phase--closed {
+    --phase-light: 71 85 105;
+    --phase-dark: 148 163 184;
+  }
+
+  .tick-architecture__lane-phase--boundary {
+    --phase-light: 109 40 217;
+    --phase-dark: 167 139 250;
+  }
+
+  .tick-architecture__lane-phase--game,
+  .tick-architecture__lane-phase--ready,
+  .tick-architecture__lane-phase--verify {
+    --phase-light: 4 120 87;
+    --phase-dark: 52 211 153;
+  }
+
+  .tick-architecture__lane-phase--send {
+    --phase-light: 29 78 216;
+    --phase-dark: 96 165 250;
+  }
+
+  .tick-architecture__lane-phase--scheduler {
+    --phase-light: 161 98 7;
+    --phase-dark: 251 191 36;
+  }
+
+  .tick-architecture__lane-phase--encode {
+    --phase-light: 8 145 178;
+    --phase-dark: 34 211 238;
+  }
+
+  .tick-architecture__lane-phase--skip {
+    --phase-light: 190 18 60;
+    --phase-dark: 251 113 133;
+  }
+
+  .tick-architecture__track {
+    position: relative;
+    height: 3.35rem;
+    overflow: hidden;
+    border: 1px solid var(--tick-border);
+    border-radius: 0;
+    background:
+      repeating-linear-gradient(
+        90deg,
+        transparent 0,
+        transparent calc(8.333% - 1px),
+        var(--tick-grid) calc(8.333% - 1px),
+        var(--tick-grid) 8.333%
+      ),
+      var(--tick-surface);
+  }
+
+  .tick-architecture__event {
+    --event-color: 94 234 212;
+    --event-progress: 0%;
+
+    position: absolute;
+    z-index: 1;
+    top: 0.42rem;
+    bottom: 0.42rem;
+    left: var(--event-left);
+    right: calc(100% - var(--event-end));
+    display: flex;
+    box-sizing: border-box;
+    min-width: 0;
+    container-name: timeline-event;
+    container-type: inline-size;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid rgb(var(--event-color) / 0.24);
+    border-radius: 0;
+    padding-inline: 0;
+    background: rgb(var(--event-color) / 0.09);
+    color: var(--tick-heading);
+    line-height: 1.05;
+    opacity: 0.68;
+    transition: opacity 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  }
+
+  .tick-architecture__event::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0 auto 0 0;
+    width: var(--event-progress);
+    background: linear-gradient(
+      90deg,
+      rgb(var(--event-color) / 0.1),
+      rgb(var(--event-color) / 0.27)
+    );
+    content: "";
+  }
+
+  .tick-architecture__event[data-state="past"] {
+    opacity: 0.88;
+  }
+
+  .tick-architecture__event[data-state="active"] {
+    z-index: 2;
+    border-color: rgb(var(--event-color) / 0.68);
+    box-shadow: inset 0 0 0 1px rgb(var(--event-color) / 0.1);
+    opacity: 1;
+    transform: translateY(-1px);
+  }
+
+  .tick-architecture__event-label,
+  .tick-architecture__event-detail {
+    display: block;
+    min-width: 0;
+    padding-inline: 0.4rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .tick-architecture__event-label {
+    font-size: 0.66rem;
+    font-weight: 800;
+  }
+
+  .tick-architecture__event-detail {
+    margin-top: 0.18rem;
+    color: var(--tick-muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.52rem;
+  }
+
+  @container timeline-event (max-width: 7rem) {
+    .tick-architecture__event-detail {
+      display: none;
+    }
+  }
+
+  @container timeline-event (max-width: 4rem) {
+    .tick-architecture__event-label {
+      display: none;
+    }
+  }
+
+  .tick-architecture__event--packets {
+    --event-color: 56 189 248;
+  }
+
+  .tick-architecture__event--closed {
+    --event-color: 148 163 184;
+
+    background:
+      repeating-linear-gradient(
+        -45deg,
+        rgb(148 163 184 / 0.13),
+        rgb(148 163 184 / 0.13) 5px,
+        rgb(148 163 184 / 0.045) 5px,
+        rgb(148 163 184 / 0.045) 10px
+      );
+  }
+
+  .tick-architecture__event--boundary {
+    --event-color: 167 139 250;
+  }
+
+  .tick-architecture__event--game,
+  .tick-architecture__event--ready,
+  .tick-architecture__event--verify {
+    --event-color: 52 211 153;
+  }
+
+  .tick-architecture__event--send {
+    --event-color: 96 165 250;
+  }
+
+  .tick-architecture__event--scheduler {
+    --event-color: 251 191 36;
+  }
+
+  .tick-architecture__event--encode {
+    --event-color: 34 211 238;
+  }
+
+  .tick-architecture__event--skip {
+    --event-color: 251 113 133;
+    background:
+      repeating-linear-gradient(
+        -45deg,
+        rgb(251 113 133 / 0.13),
+        rgb(251 113 133 / 0.13) 5px,
+        rgb(251 113 133 / 0.05) 5px,
+        rgb(251 113 133 / 0.05) 10px
+      );
+  }
+
+  .tick-architecture__explanation {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.8rem;
+    align-items: flex-start;
+    margin: 1.2rem 0 0;
+    border: 0;
+    border-left: 2px solid rgb(16 185 129 / 0.5);
+    padding: 0.2rem 0 0.2rem 1rem;
+  }
+
+  .tick-architecture__explanation--warning {
+    border-color: rgb(245 158 11 / 0.6);
+  }
+
+  .tick-architecture__status-dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    margin-top: 0.28rem;
+    border-radius: 0;
+    background: rgb(52 211 153);
+  }
+
+  .tick-architecture__explanation--warning .tick-architecture__status-dot {
+    background: rgb(251 191 36);
+  }
+
+  .tick-architecture__explanation p,
+  .tick-architecture__explanation strong,
+  .tick-architecture__explanation span {
+    display: block;
+    margin: 0;
+  }
+
+  .tick-architecture__explanation p {
+    margin-bottom: 0.18rem;
+    color: rgb(94 234 212);
+    font-family: "Minecraft", sans-serif;
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .tick-architecture__explanation--warning p {
+    color: rgb(253 224 71);
+  }
+
+  .tick-architecture__explanation strong {
+    color: var(--tick-heading);
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  .tick-architecture__explanation span {
+    margin-top: 0.2rem;
+    color: var(--tick-muted);
+    font-size: 0.76rem;
+    line-height: 1.55;
+  }
+
+  .tick-architecture figcaption {
+    max-width: 47rem;
+    margin: 1.1rem auto 0;
+    color: var(--tick-faint);
+    font-size: 0.76rem;
+    font-style: italic;
+    line-height: 1.55;
+    text-align: center;
+  }
+
+  @media (max-width: 640px) {
+    .tick-architecture {
+      margin-block: 2.25rem;
+      padding-block: 1.25rem;
+    }
+
+    .tick-architecture__header {
+      align-items: center;
+    }
+
+    .tick-architecture__play span {
+      position: absolute;
+      overflow: hidden;
+      width: 1px;
+      height: 1px;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+      clip-path: inset(50%);
+    }
+
+    .tick-architecture__play {
+      width: 2.1rem;
+      justify-content: center;
+      padding-inline: 0;
+    }
+
+    .tick-architecture__scenario-picker {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: 100%;
+    }
+
+    .tick-architecture__scenario-picker button {
+      padding-inline: 0.35rem;
+      font-size: 0.62rem;
+    }
+
+    .tick-architecture__axis {
+      margin-left: 0;
+    }
+
+    .tick-architecture__lanes {
+      gap: 0.85rem;
+    }
+
+    .tick-architecture__boundaries {
+      top: 1.95rem;
+      left: 0;
+    }
+
+    .tick-architecture__lane {
+      display: block;
+    }
+
+    .tick-architecture__lane-label {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .tick-architecture__lane-label > strong,
+    .tick-architecture__lane-phases {
+      display: inline;
+    }
+
+    .tick-architecture__lane-phases {
+      margin: 0;
+      text-align: right;
+    }
+
+    .tick-architecture__track {
+      height: 3rem;
+    }
+
+    .tick-architecture__event {
+      top: 0.36rem;
+      bottom: 0.36rem;
+    }
+
+    .tick-architecture__event-label,
+    .tick-architecture__event-detail {
+      padding-inline: 0.25rem;
+    }
+
+    .tick-architecture__event-label {
+      font-size: 0.55rem;
+    }
+
+    .tick-architecture__event-detail {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tick-architecture__event {
+      transition: none;
+    }
+  }
